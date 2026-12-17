@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16",
+ "geradoEm": "2026-12-17",
  "capacidades": {
   "poketrace": {
    "eu_market": false,
@@ -769,6 +769,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 1.895
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 1.895
     }
@@ -2092,6 +2097,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 0.99
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 0.99
     }
@@ -4107,6 +4117,11 @@
      "data": "2026-12-13",
      "fonte": "auto",
      "preco": 2.0
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 2.0
     }
    ]
   },
@@ -4583,14 +4598,14 @@
    "img": "https://images.pokemontcg.io/me2/4_hires.png",
    "origem": "manual",
    "racio": 1,
-   "score": 50,
-   "veredito": "Acompanhar",
+   "score": 41,
+   "veredito": "Evitar",
    "detalhe": {
-    "tendencia": 0.0,
+    "tendencia": -18.750000000000004,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 15.0,
+      "v": 5.624999999999998,
       "estado": "ok",
       "max": 30
      },
@@ -4615,11 +4630,11 @@
       "max": 10
      }
     },
-    "base": 50.0,
+    "base": 40.625,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 15.0,
+     "tendencia": 5.624999999999998,
      "escassez": 12,
      "procura": 16,
      "idade": 2,
@@ -5023,6 +5038,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 0.65
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 0.65
     }
    ]
   },
@@ -5045,14 +5065,14 @@
    "img": "https://images.pokemontcg.io/me2/5_hires.png",
    "origem": "manual",
    "racio": 1,
-   "score": 44,
-   "veredito": "Evitar",
+   "score": 53,
+   "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": -11.111111111111107,
+    "tendencia": 6.666666666666673,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 9.444444444444446,
+      "v": 18.333333333333336,
       "estado": "ok",
       "max": 30
      },
@@ -5077,11 +5097,11 @@
       "max": 10
      }
     },
-    "base": 44.44444444444444,
+    "base": 53.333333333333336,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 9.444444444444446,
+     "tendencia": 18.333333333333336,
      "escassez": 12,
      "procura": 16,
      "idade": 2,
@@ -5440,6 +5460,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 0.16
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 0.16
     }
    ]
   },
@@ -5462,14 +5487,14 @@
    "img": "https://images.pokemontcg.io/me2/2_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 65,
-   "veredito": "Acompanhar",
+   "score": 45,
+   "veredito": "Evitar",
    "detalhe": {
-    "tendencia": 947.3684210526314,
+    "tendencia": -10.52631578947368,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 30,
+      "v": 9.736842105263161,
       "estado": "ok",
       "max": 30
      },
@@ -5494,11 +5519,11 @@
       "max": 10
      }
     },
-    "base": 65,
+    "base": 44.736842105263165,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 30,
+     "tendencia": 9.736842105263161,
      "escassez": 12,
      "procura": 16,
      "idade": 2,
@@ -5537,7 +5562,7 @@
      "total": 12
     }
    },
-   "precoAtual": 1.99,
+   "precoAtual": 0.17,
    "moeda": "USD",
    "confianca": 100,
    "campos_auto": [],
@@ -5892,6 +5917,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 1.99
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 0.17
     }
    ]
   },
@@ -5914,14 +5944,14 @@
    "img": "https://images.pokemontcg.io/me2/1_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 43,
+   "score": 35,
    "veredito": "Evitar",
    "detalhe": {
-    "tendencia": -13.333333333333327,
+    "tendencia": -86.86868686868688,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 8.333333333333336,
+      "v": 0,
       "estado": "ok",
       "max": 30
      },
@@ -5946,11 +5976,11 @@
       "max": 10
      }
     },
-    "base": 43.333333333333336,
+    "base": 35,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 8.333333333333336,
+     "tendencia": 0,
      "escassez": 12,
      "procura": 16,
      "idade": 2,
@@ -6334,6 +6364,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 0.13
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 0.13
     }
    ]
   },
@@ -6356,14 +6391,14 @@
    "img": "https://images.pokemontcg.io/me2/3_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 51,
-   "veredito": "Acompanhar",
+   "score": 35,
+   "veredito": "Evitar",
    "detalhe": {
-    "tendencia": 1.5306122448979604,
+    "tendencia": -90.3061224489796,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 15.76530612244898,
+      "v": 0,
       "estado": "ok",
       "max": 30
      },
@@ -6388,11 +6423,11 @@
       "max": 10
      }
     },
-    "base": 50.765306122448976,
+    "base": 35,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 15.76530612244898,
+     "tendencia": 0,
      "escassez": 12,
      "procura": 16,
      "idade": 2,
@@ -6431,7 +6466,7 @@
      "total": 12
     }
    },
-   "precoAtual": 1.99,
+   "precoAtual": 0.19,
    "moeda": "USD",
    "confianca": 100,
    "campos_auto": [],
@@ -6761,6 +6796,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 1.99
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 0.19
     }
    ]
   },
@@ -6997,14 +7037,14 @@
    "img": "https://images.pokemontcg.io/me1/5_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 67,
+   "score": 66,
    "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": 50.0,
+    "tendencia": 28.57142857142855,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 30,
+      "v": 29.285714285714278,
       "estado": "ok",
       "max": 30
      },
@@ -7029,11 +7069,11 @@
       "max": 10
      }
     },
-    "base": 67,
+    "base": 66.28571428571428,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 30,
+     "tendencia": 29.285714285714278,
      "escassez": 14,
      "procura": 16,
      "idade": 2,
@@ -7398,6 +7438,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 0.09
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 0.09
     }
    ]
   },
@@ -7420,14 +7465,14 @@
    "img": "https://images.pokemontcg.io/me1/4_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 42,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
-    "tendencia": -20.83333333333333,
+    "tendencia": -24.0,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 4.583333333333336,
+      "v": 3.0,
       "estado": "ok",
       "max": 30
      },
@@ -7452,11 +7497,11 @@
       "max": 10
      }
     },
-    "base": 41.583333333333336,
+    "base": 40.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 4.583333333333336,
+     "tendencia": 3.0,
      "escassez": 14,
      "procura": 16,
      "idade": 2,
@@ -7821,6 +7866,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 0.19
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 0.19
     }
    ]
   },
@@ -7843,14 +7893,14 @@
    "img": "https://images.pokemontcg.io/me1/2_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 47,
-   "veredito": "Evitar",
+   "score": 50,
+   "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": -9.375000000000009,
+    "tendencia": -3.3333333333333366,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 10.312499999999996,
+      "v": 13.333333333333332,
       "estado": "ok",
       "max": 30
      },
@@ -7875,11 +7925,11 @@
       "max": 10
      }
     },
-    "base": 47.3125,
+    "base": 50.33333333333333,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 10.312499999999996,
+     "tendencia": 13.333333333333332,
      "escassez": 14,
      "procura": 16,
      "idade": 2,
@@ -8244,6 +8294,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 0.29
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 0.29
     }
    ]
   },
@@ -8269,7 +8324,7 @@
    "score": 67,
    "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": 87.49999999999999,
+    "tendencia": 100.0,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
@@ -8665,6 +8720,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 0.6
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 0.6
     }
@@ -9138,6 +9198,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 0.79
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 0.79
     }
@@ -10230,6 +10295,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 570.89
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 570.89
     }
    ]
   },
@@ -10703,6 +10773,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 284.34
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 284.34
     }
    ]
   },
@@ -11131,6 +11206,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 275.08
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 275.08
     }
    ]
   },
@@ -11552,6 +11632,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 253.68
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 253.68
     }
@@ -12020,6 +12105,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 173.8
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 173.8
     }
@@ -14770,7 +14860,7 @@
    "score": 41,
    "veredito": "Evitar",
    "detalhe": {
-    "tendencia": -39.50338600451467,
+    "tendencia": -44.51345755693581,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
@@ -15166,6 +15256,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 2.68
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 2.68
     }
@@ -18268,6 +18363,11 @@
      "data": "2026-12-12",
      "fonte": "auto",
      "preco": 73.4
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 73.4
     }
    ]
   },
@@ -19798,8 +19898,8 @@
      "total": 18
     }
    },
-   "precoAtual": 551.9,
-   "moeda": "EUR",
+   "precoAtual": 525.0,
+   "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -20134,6 +20234,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 551.9
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 525.0
     }
    ]
   },
@@ -22319,6 +22424,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 269.65
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 269.65
     }
    ]
   },
@@ -22767,6 +22877,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 146.18
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 146.18
     }
    ]
   },
@@ -23208,6 +23323,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 61.63
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 61.63
     }
@@ -23673,6 +23793,11 @@
      "data": "2026-12-16",
      "fonte": "auto",
      "preco": 41.9
+    },
+    {
+     "data": "2026-12-17",
+     "fonte": "auto",
+     "preco": 41.9
     }
    ]
   },
@@ -24094,6 +24219,11 @@
     },
     {
      "data": "2026-12-16",
+     "fonte": "auto",
+     "preco": 40.61
+    },
+    {
+     "data": "2026-12-17",
      "fonte": "auto",
      "preco": 40.61
     }
@@ -28063,7 +28193,7 @@
     "horizonte": 90,
     "universo": {
      "n": 100,
-     "media": 82.3,
+     "media": 74.1,
      "mediana": 0.0
     },
     "vereditos": {
@@ -28072,21 +28202,21 @@
       "media": -56.0,
       "mediana": -58.4,
       "acerto": 0,
-      "vantagem": -138.3
+      "vantagem": -130.1
      },
      "Evitar": {
       "n": 27,
       "media": 76.9,
       "mediana": 0.0,
       "acerto": 59,
-      "vantagem": -5.4
+      "vantagem": 2.8
      },
      "Acompanhar": {
       "n": 69,
-      "media": 92.5,
+      "media": 80.6,
       "mediana": 0.0,
       "acerto": null,
-      "vantagem": 10.2
+      "vantagem": 6.5
      }
     }
    },
@@ -28119,7 +28249,7 @@
     "score": 58,
     "precoRef": 2.45,
     "precoFim": 1.9,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": -22.7,
     "acertou": null
@@ -28147,7 +28277,7 @@
     "score": 28,
     "precoRef": 0.99,
     "precoFim": 0.99,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -28259,7 +28389,7 @@
     "score": 40,
     "precoRef": 1.99,
     "precoFim": 2.0,
-    "dataFim": "2026-12-13",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 0.5,
     "acertou": false
@@ -28287,7 +28417,7 @@
     "score": 46,
     "precoRef": 0.61,
     "precoFim": 0.65,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 6.6,
     "acertou": false
@@ -28301,7 +28431,7 @@
     "score": 54,
     "precoRef": 0.15,
     "precoFim": 0.16,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 6.7,
     "acertou": null
@@ -28314,10 +28444,10 @@
     "veredito": "Acompanhar",
     "score": 62,
     "precoRef": 0.25,
-    "precoFim": 1.99,
-    "dataFim": "2026-12-16",
+    "precoFim": 0.17,
+    "dataFim": "2026-12-17",
     "moeda": "USD",
-    "retorno": 696.0,
+    "retorno": -32.0,
     "acertou": null
    },
    {
@@ -28329,7 +28459,7 @@
     "score": 46,
     "precoRef": 0.13,
     "precoFim": 0.13,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -28342,10 +28472,10 @@
     "veredito": "Acompanhar",
     "score": 65,
     "precoRef": 1.96,
-    "precoFim": 1.99,
-    "dataFim": "2026-12-16",
+    "precoFim": 0.19,
+    "dataFim": "2026-12-17",
     "moeda": "USD",
-    "retorno": 1.5,
+    "retorno": -90.3,
     "acertou": null
    },
    {
@@ -28357,7 +28487,7 @@
     "score": 52,
     "precoRef": 0.06,
     "precoFim": 0.09,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 50.0,
     "acertou": null
@@ -28371,7 +28501,7 @@
     "score": 59,
     "precoRef": 0.24,
     "precoFim": 0.19,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": -20.8,
     "acertou": null
@@ -28385,7 +28515,7 @@
     "score": 52,
     "precoRef": 0.3,
     "precoFim": 0.29,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": -3.3,
     "acertou": null
@@ -28399,7 +28529,7 @@
     "score": 63,
     "precoRef": 0.38,
     "precoFim": 0.6,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 57.9,
     "acertou": null
@@ -28413,7 +28543,7 @@
     "score": 67,
     "precoRef": 0.79,
     "precoFim": 0.79,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": null
@@ -28427,7 +28557,7 @@
     "score": 56,
     "precoRef": 570.89,
     "precoFim": 570.89,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28441,7 +28571,7 @@
     "score": 56,
     "precoRef": 284.34,
     "precoFim": 284.34,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28455,7 +28585,7 @@
     "score": 56,
     "precoRef": 275.08,
     "precoFim": 275.08,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28469,7 +28599,7 @@
     "score": 56,
     "precoRef": 253.68,
     "precoFim": 253.68,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28483,7 +28613,7 @@
     "score": 56,
     "precoRef": 173.8,
     "precoFim": 173.8,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28553,7 +28683,7 @@
     "score": 41,
     "precoRef": 2.68,
     "precoFim": 2.68,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -28721,7 +28851,7 @@
     "score": 56,
     "precoRef": 269.65,
     "precoFim": 269.65,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28735,7 +28865,7 @@
     "score": 56,
     "precoRef": 146.18,
     "precoFim": 146.18,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28749,7 +28879,7 @@
     "score": 56,
     "precoRef": 61.63,
     "precoFim": 61.63,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28763,7 +28893,7 @@
     "score": 56,
     "precoRef": 41.9,
     "precoFim": 41.9,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -28777,7 +28907,7 @@
     "score": 56,
     "precoRef": 40.61,
     "precoFim": 40.61,
-    "dataFim": "2026-12-16",
+    "dataFim": "2026-12-17",
     "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
@@ -29513,8 +29643,8 @@
   ],
   "pendentes": {
    "n": 116,
-   "diasParaPrimeira": 15
+   "diasParaPrimeira": 14
   },
-  "totalPrevisoes": 5065
+  "totalPrevisoes": 5123
  }
 }
