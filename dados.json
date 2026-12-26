@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25",
+ "geradoEm": "2026-12-26",
  "capacidades": {
   "poketrace": {
    "eu_market": false,
@@ -814,6 +814,11 @@
     },
     {
      "data": "2026-12-25",
+     "fonte": "auto",
+     "preco": 1.895
+    },
+    {
+     "data": "2026-12-26",
      "fonte": "auto",
      "preco": 1.895
     }
@@ -2454,6 +2459,11 @@
     },
     {
      "data": "2026-12-25",
+     "fonte": "auto",
+     "preco": 2.68
+    },
+    {
+     "data": "2026-12-26",
      "fonte": "auto",
      "preco": 2.68
     }
@@ -4497,6 +4507,11 @@
     },
     {
      "data": "2026-12-24",
+     "fonte": "auto",
+     "preco": 2.1
+    },
+    {
+     "data": "2026-12-26",
      "fonte": "auto",
      "preco": 2.1
     }
@@ -11576,6 +11591,11 @@
      "data": "2026-12-24",
      "fonte": "auto",
      "preco": 55.0
+    },
+    {
+     "data": "2026-12-26",
+     "fonte": "auto",
+     "preco": 55.0
     }
    ]
   },
@@ -15375,7 +15395,7 @@
    "score": 41,
    "veredito": "Evitar",
    "detalhe": {
-    "tendencia": -37.38317757009346,
+    "tendencia": -42.11663066954643,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
@@ -15796,6 +15816,11 @@
     },
     {
      "data": "2026-12-23",
+     "fonte": "auto",
+     "preco": 2.68
+    },
+    {
+     "data": "2026-12-26",
      "fonte": "auto",
      "preco": 2.68
     }
@@ -19349,6 +19374,11 @@
     },
     {
      "data": "2026-12-22",
+     "fonte": "auto",
+     "preco": 54.99
+    },
+    {
+     "data": "2026-12-26",
      "fonte": "auto",
      "preco": 54.99
     }
@@ -23764,8 +23794,8 @@
      "total": 18
     }
    },
-   "precoAtual": 61.63,
-   "moeda": "EUR",
+   "precoAtual": 55.0,
+   "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -24135,6 +24165,11 @@
      "data": "2026-12-24",
      "fonte": "auto",
      "preco": 61.63
+    },
+    {
+     "data": "2026-12-26",
+     "fonte": "auto",
+     "preco": 55.0
     }
    ]
   },
@@ -29109,7 +29144,7 @@
     "score": 58,
     "precoRef": 2.45,
     "precoFim": 1.9,
-    "dataFim": "2026-12-25",
+    "dataFim": "2026-12-26",
     "moeda": "USD",
     "retorno": -22.7,
     "acertou": null
@@ -29151,7 +29186,7 @@
     "score": 43,
     "precoRef": 2.68,
     "precoFim": 2.68,
-    "dataFim": "2026-12-25",
+    "dataFim": "2026-12-26",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -29263,7 +29298,7 @@
     "score": 40,
     "precoRef": 2.1,
     "precoFim": 2.1,
-    "dataFim": "2026-12-24",
+    "dataFim": "2026-12-26",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -29557,7 +29592,7 @@
     "score": 41,
     "precoRef": 2.68,
     "precoFim": 2.68,
-    "dataFim": "2026-12-23",
+    "dataFim": "2026-12-26",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -30517,8 +30552,8 @@
   ],
   "pendentes": {
    "n": 116,
-   "diasParaPrimeira": 6
+   "diasParaPrimeira": 5
   },
-  "totalPrevisoes": 5587
+  "totalPrevisoes": 5645
  }
 }
