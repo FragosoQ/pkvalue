@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-27",
+ "geradoEm": "2026-12-28",
  "capacidades": {
   "poketrace": {
    "eu_market": false,
@@ -826,6 +826,11 @@
      "data": "2026-12-27",
      "fonte": "auto",
      "preco": 1.895
+    },
+    {
+     "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 1.895
     }
    ]
   },
@@ -953,6 +958,11 @@
      "data": "2026-11-23",
      "fonte": "auto",
      "preco": 0.99
+    },
+    {
+     "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 0.99
     }
    ]
   },
@@ -978,7 +988,7 @@
    "score": 58,
    "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": 1550.0,
+    "tendencia": 1081.8181818181818,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
@@ -1050,7 +1060,7 @@
      "total": 7
     }
    },
-   "precoAtual": 0.99,
+   "precoAtual": 1.3,
    "moeda": "USD",
    "confianca": 100,
    "campos_auto": [],
@@ -1120,6 +1130,11 @@
      "data": "2026-10-21",
      "fonte": "auto",
      "preco": 0.99
+    },
+    {
+     "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 1.3
     }
    ]
   },
@@ -2469,6 +2484,11 @@
     },
     {
      "data": "2026-12-26",
+     "fonte": "auto",
+     "preco": 2.68
+    },
+    {
+     "data": "2026-12-28",
      "fonte": "auto",
      "preco": 2.68
     }
@@ -4018,6 +4038,11 @@
     },
     {
      "data": "2026-12-25",
+     "fonte": "auto",
+     "preco": 1.69
+    },
+    {
+     "data": "2026-12-28",
      "fonte": "auto",
      "preco": 1.69
     }
@@ -5682,14 +5707,14 @@
    "img": "https://images.pokemontcg.io/me2/2_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 35,
-   "veredito": "Evitar",
+   "score": 65,
+   "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": -29.166666666666657,
+    "tendencia": 729.1666666666667,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 0.4166666666666714,
+      "v": 30,
       "estado": "ok",
       "max": 30
      },
@@ -5714,11 +5739,11 @@
       "max": 10
      }
     },
-    "base": 35.41666666666667,
+    "base": 65,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 0.4166666666666714,
+     "tendencia": 30,
      "escassez": 12,
      "procura": 16,
      "idade": 2,
@@ -5757,7 +5782,7 @@
      "total": 12
     }
    },
-   "precoAtual": 0.17,
+   "precoAtual": 1.99,
    "moeda": "USD",
    "confianca": 100,
    "campos_auto": [],
@@ -6147,6 +6172,11 @@
      "data": "2026-12-27",
      "fonte": "auto",
      "preco": 0.17
+    },
+    {
+     "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 1.99
     }
    ]
   },
@@ -12191,8 +12221,8 @@
      "total": 18
     }
    },
-   "precoAtual": 173.8,
-   "moeda": "EUR",
+   "precoAtual": 76.86,
+   "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -12592,6 +12622,11 @@
      "data": "2026-12-27",
      "fonte": "auto",
      "preco": 173.8
+    },
+    {
+     "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 76.86
     }
    ]
   },
@@ -15457,14 +15492,14 @@
    "img": "https://images.pokemontcg.io/sv8pt5/6_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 48,
+   "score": 41,
    "veredito": "Evitar",
    "detalhe": {
-    "tendencia": -15.459882583170254,
+    "tendencia": -47.55381604696674,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 7.270058708414873,
+      "v": 0,
       "estado": "ok",
       "max": 30
      },
@@ -15489,11 +15524,11 @@
       "max": 10
      }
     },
-    "base": 48.27005870841487,
+    "base": 41,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 7.270058708414873,
+     "tendencia": 0,
      "escassez": 18,
      "procura": 16,
      "idade": 2,
@@ -15532,7 +15567,7 @@
      "total": 18
     }
    },
-   "precoAtual": 4.32,
+   "precoAtual": 2.68,
    "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
@@ -15893,6 +15928,11 @@
      "data": "2026-12-27",
      "fonte": "auto",
      "preco": 4.32
+    },
+    {
+     "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 2.68
     }
    ]
   },
@@ -19098,6 +19138,11 @@
      "data": "2026-12-17",
      "fonte": "auto",
      "preco": 73.4
+    },
+    {
+     "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 73.4
     }
    ]
   },
@@ -22042,8 +22087,8 @@
      "total": 18
     }
    },
-   "precoAtual": 95.6,
-   "moeda": "EUR",
+   "precoAtual": 99.95,
+   "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -22433,6 +22478,11 @@
      "data": "2026-12-27",
      "fonte": "auto",
      "preco": 95.6
+    },
+    {
+     "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 99.95
     }
    ]
   },
@@ -29237,8 +29287,8 @@
    {
     "horizonte": 90,
     "universo": {
-     "n": 101,
-     "media": 75.1,
+     "n": 104,
+     "media": 115.5,
      "mediana": 0.0
     },
     "vereditos": {
@@ -29247,21 +29297,21 @@
       "media": -57.9,
       "mediana": -62.1,
       "acerto": 0,
-      "vantagem": -133.0
+      "vantagem": -173.4
      },
      "Evitar": {
-      "n": 27,
-      "media": 85.5,
+      "n": 29,
+      "media": 169.7,
       "mediana": 0.0,
-      "acerto": 56,
-      "vantagem": 10.4
+      "acerto": 55,
+      "vantagem": 54.2
      },
      "Acompanhar": {
-      "n": 70,
-      "media": 78.7,
+      "n": 71,
+      "media": 103.1,
       "mediana": 0.0,
       "acerto": null,
-      "vantagem": 3.6
+      "vantagem": -12.4
      }
     }
    },
@@ -29294,9 +29344,37 @@
     "score": 58,
     "precoRef": 2.45,
     "precoFim": 1.9,
-    "dataFim": "2026-12-27",
+    "dataFim": "2026-12-28",
     "moeda": "USD",
     "retorno": -22.7,
+    "acertou": null
+   },
+   {
+    "item_id": "d-me5-5",
+    "nome": "Poltchageist 5/84",
+    "data": "2026-10-01",
+    "horizonte": 90,
+    "veredito": "Evitar",
+    "score": 40,
+    "precoRef": 0.14,
+    "precoFim": 0.99,
+    "dataFim": "2026-12-28",
+    "moeda": "USD",
+    "retorno": 607.1,
+    "acertou": false
+   },
+   {
+    "item_id": "d-me5-2",
+    "nome": "Grubbin 2/84",
+    "data": "2026-10-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 58,
+    "precoRef": 0.11,
+    "precoFim": 1.3,
+    "dataFim": "2026-12-28",
+    "moeda": "USD",
+    "retorno": 1081.8,
     "acertou": null
    },
    {
@@ -29336,7 +29414,7 @@
     "score": 43,
     "precoRef": 2.68,
     "precoFim": 2.68,
-    "dataFim": "2026-12-26",
+    "dataFim": "2026-12-28",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -29420,7 +29498,7 @@
     "score": 40,
     "precoRef": 1.69,
     "precoFim": 1.69,
-    "dataFim": "2026-12-25",
+    "dataFim": "2026-12-28",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -29489,10 +29567,10 @@
     "veredito": "Acompanhar",
     "score": 62,
     "precoRef": 0.25,
-    "precoFim": 0.17,
-    "dataFim": "2026-12-27",
+    "precoFim": 1.99,
+    "dataFim": "2026-12-28",
     "moeda": "USD",
-    "retorno": -32.0,
+    "retorno": 696.0,
     "acertou": null
    },
    {
@@ -29741,11 +29819,11 @@
     "veredito": "Evitar",
     "score": 41,
     "precoRef": 2.68,
-    "precoFim": 4.32,
-    "dataFim": "2026-12-27",
+    "precoFim": 2.68,
+    "dataFim": "2026-12-28",
     "moeda": "USD",
-    "retorno": 61.2,
-    "acertou": false
+    "retorno": 0.0,
+    "acertou": true
    },
    {
     "item_id": "d-sv8pt5-8",
@@ -30095,6 +30173,20 @@
     "dataFim": "2026-11-23",
     "moeda": "USD",
     "retorno": 607.1,
+    "acertou": false
+   },
+   {
+    "item_id": "d-me5-2",
+    "nome": "Grubbin 2/84",
+    "data": "2026-09-07",
+    "horizonte": 90,
+    "veredito": "Evitar",
+    "score": 40,
+    "precoRef": 0.06,
+    "precoFim": 1.3,
+    "dataFim": "2026-12-28",
+    "moeda": "USD",
+    "retorno": 2066.7,
     "acertou": false
    },
    {
@@ -30702,8 +30794,8 @@
   ],
   "pendentes": {
    "n": 116,
-   "diasParaPrimeira": 4
+   "diasParaPrimeira": 3
   },
-  "totalPrevisoes": 5703
+  "totalPrevisoes": 5761
  }
 }
