@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-30",
+ "geradoEm": "2026-12-31",
  "capacidades": {
   "poketrace": {
    "eu_market": false,
@@ -839,6 +839,11 @@
     },
     {
      "data": "2026-12-30",
+     "fonte": "auto",
+     "preco": 1.895
+    },
+    {
+     "data": "2026-12-31",
      "fonte": "auto",
      "preco": 1.895
     }
@@ -2506,6 +2511,11 @@
      "data": "2026-12-28",
      "fonte": "auto",
      "preco": 2.68
+    },
+    {
+     "data": "2026-12-31",
+     "fonte": "auto",
+     "preco": 2.68
     }
    ]
   },
@@ -4068,6 +4078,11 @@
     },
     {
      "data": "2026-12-28",
+     "fonte": "auto",
+     "preco": 1.69
+    },
+    {
+     "data": "2026-12-31",
      "fonte": "auto",
      "preco": 1.69
     }
@@ -6229,14 +6244,14 @@
    "img": "https://images.pokemontcg.io/me2/1_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 65,
+   "score": 50,
    "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": 661.5384615384615,
+    "tendencia": 0.0,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 30,
+      "v": 15.0,
       "estado": "ok",
       "max": 30
      },
@@ -6261,11 +6276,11 @@
       "max": 10
      }
     },
-    "base": 65,
+    "base": 50.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 30,
+     "tendencia": 15.0,
      "escassez": 12,
      "procura": 16,
      "idade": 2,
@@ -6682,6 +6697,11 @@
     },
     {
      "data": "2026-12-29",
+     "fonte": "auto",
+     "preco": 0.99
+    },
+    {
+     "data": "2026-12-31",
      "fonte": "auto",
      "preco": 0.99
     }
@@ -10770,6 +10790,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 570.89
+    },
+    {
+     "data": "2026-12-31",
+     "fonte": "auto",
+     "preco": 570.89
     }
    ]
   },
@@ -11278,6 +11303,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 284.34
+    },
+    {
+     "data": "2026-12-31",
+     "fonte": "auto",
+     "preco": 284.34
     }
    ]
   },
@@ -11756,6 +11786,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 275.08
+    },
+    {
+     "data": "2026-12-31",
+     "fonte": "auto",
+     "preco": 275.08
     }
    ]
   },
@@ -12207,6 +12242,11 @@
     },
     {
      "data": "2026-12-30",
+     "fonte": "auto",
+     "preco": 253.68
+    },
+    {
+     "data": "2026-12-31",
      "fonte": "auto",
      "preco": 253.68
     }
@@ -12715,6 +12755,11 @@
     },
     {
      "data": "2026-12-30",
+     "fonte": "auto",
+     "preco": 173.8
+    },
+    {
+     "data": "2026-12-31",
      "fonte": "auto",
      "preco": 173.8
     }
@@ -13516,8 +13561,8 @@
      "total": 14
     }
    },
-   "precoAtual": 60.24,
-   "moeda": "EUR",
+   "precoAtual": 25.0,
+   "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -13912,6 +13957,11 @@
      "data": "2026-12-29",
      "fonte": "auto",
      "preco": 60.24
+    },
+    {
+     "data": "2026-12-31",
+     "fonte": "auto",
+     "preco": 25.0
     }
    ]
   },
@@ -17021,14 +17071,14 @@
    "img": "https://images.pokemontcg.io/sv8pt5/3_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 71,
-   "veredito": "Comprar",
+   "score": 56,
+   "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": 160.0,
+    "tendencia": 0.0,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 30,
+      "v": 15.0,
       "estado": "ok",
       "max": 30
      },
@@ -17053,11 +17103,11 @@
       "max": 10
      }
     },
-    "base": 71,
+    "base": 56.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 30,
+     "tendencia": 15.0,
      "escassez": 18,
      "procura": 16,
      "idade": 2,
@@ -17096,7 +17146,7 @@
      "total": 18
     }
    },
-   "precoAtual": 0.13,
+   "precoAtual": 2.99,
    "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
@@ -17462,6 +17512,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 0.13
+    },
+    {
+     "data": "2026-12-31",
+     "fonte": "auto",
+     "preco": 2.99
     }
    ]
   },
@@ -17954,7 +18009,7 @@
    "proc": 4,
    "links": [],
    "notas": "",
-   "producao": "fora",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -17962,8 +18017,8 @@
    "img": "https://images.pokemontcg.io/sv8/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 76,
-   "veredito": "Comprar",
+   "score": 67,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -17974,7 +18029,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 23,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -17994,12 +18049,12 @@
       "max": 10
      }
     },
-    "base": 53,
+    "base": 47,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 23,
+     "escassez": 17,
      "procura": 16,
      "idade": 4,
      "tipo": 10
@@ -18007,7 +18062,7 @@
     "escassez": {
      "sub": {
       "producao": {
-       "v": 10,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
@@ -18032,9 +18087,9 @@
        "max": 2
       }
      },
-     "base": 18,
+     "base": 13,
      "baseMax": 23,
-     "total": 23
+     "total": 17
     }
    },
    "precoAtual": null,
@@ -18061,7 +18116,7 @@
    "proc": 3,
    "links": [],
    "notas": "",
-   "producao": "fora",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18069,8 +18124,8 @@
    "img": "https://images.pokemontcg.io/sv8/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 70,
-   "veredito": "Comprar",
+   "score": 61,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -18081,7 +18136,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 23,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -18101,12 +18156,12 @@
       "max": 10
      }
     },
-    "base": 49,
+    "base": 43,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 23,
+     "escassez": 17,
      "procura": 12,
      "idade": 4,
      "tipo": 10
@@ -18114,7 +18169,7 @@
     "escassez": {
      "sub": {
       "producao": {
-       "v": 10,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
@@ -18139,9 +18194,9 @@
        "max": 2
       }
      },
-     "base": 18,
+     "base": 13,
      "baseMax": 23,
-     "total": 23
+     "total": 17
     }
    },
    "precoAtual": null,
@@ -18168,7 +18223,7 @@
    "proc": 4,
    "links": [],
    "notas": "Special Illustration Rare",
-   "producao": "fora",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18176,7 +18231,7 @@
    "img": "https://images.pokemontcg.io/sv8/238_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 63,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -18188,7 +18243,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 23,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -18208,12 +18263,12 @@
       "max": 10
      }
     },
-    "base": 63.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 23,
+     "escassez": 17,
      "procura": 16,
      "idade": 4,
      "tipo": 5
@@ -18221,7 +18276,7 @@
     "escassez": {
      "sub": {
       "producao": {
-       "v": 10,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
@@ -18246,9 +18301,9 @@
        "max": 2
       }
      },
-     "base": 18,
+     "base": 13,
      "baseMax": 23,
-     "total": 23
+     "total": 17
     }
    },
    "precoAtual": 126.0,
@@ -18551,7 +18606,7 @@
    "proc": 4,
    "links": [],
    "notas": "Special Illustration Rare",
-   "producao": "fora",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18559,7 +18614,7 @@
    "img": "https://images.pokemontcg.io/sv8/239_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 63,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -18571,7 +18626,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 23,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -18591,12 +18646,12 @@
       "max": 10
      }
     },
-    "base": 63.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 23,
+     "escassez": 17,
      "procura": 16,
      "idade": 4,
      "tipo": 5
@@ -18604,7 +18659,7 @@
     "escassez": {
      "sub": {
       "producao": {
-       "v": 10,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
@@ -18629,9 +18684,9 @@
        "max": 2
       }
      },
-     "base": 18,
+     "base": 13,
      "baseMax": 23,
-     "total": 23
+     "total": 17
     }
    },
    "precoAtual": 125.0,
@@ -18905,6 +18960,11 @@
      "data": "2026-12-27",
      "fonte": "auto",
      "preco": 125.0
+    },
+    {
+     "data": "2026-12-31",
+     "fonte": "auto",
+     "preco": 125.0
     }
    ]
   },
@@ -18919,7 +18979,7 @@
    "proc": 4,
    "links": [],
    "notas": "Special Illustration Rare",
-   "producao": "fora",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18927,7 +18987,7 @@
    "img": "https://images.pokemontcg.io/sv8/237_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 63,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -18939,7 +18999,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 23,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -18959,12 +19019,12 @@
       "max": 10
      }
     },
-    "base": 63.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 23,
+     "escassez": 17,
      "procura": 16,
      "idade": 4,
      "tipo": 5
@@ -18972,7 +19032,7 @@
     "escassez": {
      "sub": {
       "producao": {
-       "v": 10,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
@@ -18997,9 +19057,9 @@
        "max": 2
       }
      },
-     "base": 18,
+     "base": 13,
      "baseMax": 23,
-     "total": 23
+     "total": 17
     }
    },
    "precoAtual": 73.4,
@@ -19302,7 +19362,7 @@
    "proc": 4,
    "links": [],
    "notas": "Hyper Rare",
-   "producao": "fora",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -19310,7 +19370,7 @@
    "img": "https://images.pokemontcg.io/sv8/247_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 68,
+   "score": 62,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 9.980000000000004,
@@ -19322,7 +19382,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 23,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -19342,12 +19402,12 @@
       "max": 10
      }
     },
-    "base": 67.99000000000001,
+    "base": 61.99,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 19.990000000000002,
-     "escassez": 23,
+     "escassez": 17,
      "procura": 16,
      "idade": 4,
      "tipo": 5
@@ -19355,7 +19415,7 @@
     "escassez": {
      "sub": {
       "producao": {
-       "v": 10,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
@@ -19380,9 +19440,9 @@
        "max": 2
       }
      },
-     "base": 18,
+     "base": 13,
      "baseMax": 23,
-     "total": 23
+     "total": 17
     }
    },
    "precoAtual": 54.99,
@@ -19685,7 +19745,7 @@
    "proc": 4,
    "links": [],
    "notas": "Special Illustration Rare",
-   "producao": "fora",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -19693,7 +19753,7 @@
    "img": "https://images.pokemontcg.io/sv8/240_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 63,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -19705,7 +19765,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 23,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -19725,12 +19785,12 @@
       "max": 10
      }
     },
-    "base": 63.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 23,
+     "escassez": 17,
      "procura": 16,
      "idade": 4,
      "tipo": 5
@@ -19738,7 +19798,7 @@
     "escassez": {
      "sub": {
       "producao": {
-       "v": 10,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
@@ -19763,9 +19823,9 @@
        "max": 2
       }
      },
-     "base": 18,
+     "base": 13,
      "baseMax": 23,
-     "total": 23
+     "total": 17
     }
    },
    "precoAtual": 22.0,
@@ -22257,8 +22317,8 @@
      "total": 18
     }
    },
-   "precoAtual": 95.6,
-   "moeda": "EUR",
+   "precoAtual": 99.95,
+   "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -22658,6 +22718,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 95.6
+    },
+    {
+     "data": "2026-12-31",
+     "fonte": "auto",
+     "preco": 99.95
     }
    ]
   },
@@ -25538,14 +25603,14 @@
    "img": "https://images.pokemontcg.io/swsh7/215_hires.png",
    "origem": "manual",
    "racio": 1,
-   "score": 63,
+   "score": 58,
    "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": -20.833333333333336,
+    "tendencia": -29.629629629629626,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 4.583333333333332,
+      "v": 0.1851851851851869,
       "estado": "ok",
       "max": 30
      },
@@ -25570,11 +25635,11 @@
       "max": 10
      }
     },
-    "base": 62.58333333333333,
+    "base": 58.18518518518519,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 4.583333333333332,
+     "tendencia": 0.1851851851851869,
      "escassez": 23,
      "procura": 20,
      "idade": 10,
@@ -25726,6 +25791,11 @@
     },
     {
      "data": "2026-12-24",
+     "fonte": "auto",
+     "preco": 950.0
+    },
+    {
+     "data": "2026-12-31",
      "fonte": "auto",
      "preco": 950.0
     }
@@ -29497,31 +29567,31 @@
    {
     "horizonte": 90,
     "universo": {
-     "n": 104,
-     "media": 129.1,
+     "n": 116,
+     "media": 140.3,
      "mediana": 0.0
     },
     "vereditos": {
      "Comprar": {
-      "n": 4,
-      "media": -57.9,
-      "mediana": -62.1,
-      "acerto": 0,
-      "vantagem": -187.0
+      "n": 6,
+      "media": 323.1,
+      "mediana": -29.6,
+      "acerto": 17,
+      "vantagem": 182.8
      },
      "Evitar": {
-      "n": 29,
-      "media": 218.7,
-      "mediana": 0.5,
-      "acerto": 48,
-      "vantagem": 89.6
+      "n": 32,
+      "media": 218.9,
+      "mediana": 0.3,
+      "acerto": 50,
+      "vantagem": 78.6
      },
      "Acompanhar": {
-      "n": 71,
-      "media": 103.1,
+      "n": 78,
+      "media": 93.9,
       "mediana": 0.0,
       "acerto": null,
-      "vantagem": -26.0
+      "vantagem": -46.4
      }
     }
    },
@@ -29545,6 +29615,174 @@
    }
   ],
   "casos": [
+   {
+    "item_id": "d-me5-4",
+    "nome": "Lurantis ex 4/84",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 58,
+    "precoRef": 1.76,
+    "precoFim": 1.9,
+    "dataFim": "2026-12-31",
+    "moeda": "USD",
+    "retorno": 7.7,
+    "acertou": null
+   },
+   {
+    "item_id": "d-me3-16",
+    "nome": "Salazzle ex 16/88",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Evitar",
+    "score": 43,
+    "precoRef": 2.68,
+    "precoFim": 2.68,
+    "dataFim": "2026-12-31",
+    "moeda": "USD",
+    "retorno": 0.0,
+    "acertou": true
+   },
+   {
+    "item_id": "d-me2pt5-2",
+    "nome": "Erika's Gloom 2/217",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Evitar",
+    "score": 40,
+    "precoRef": 1.69,
+    "precoFim": 1.69,
+    "dataFim": "2026-12-31",
+    "moeda": "USD",
+    "retorno": 0.0,
+    "acertou": true
+   },
+   {
+    "item_id": "d-me2-1",
+    "nome": "Oddish 1/94",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Evitar",
+    "score": 46,
+    "precoRef": 0.13,
+    "precoFim": 0.99,
+    "dataFim": "2026-12-31",
+    "moeda": "USD",
+    "retorno": 661.5,
+    "acertou": false
+   },
+   {
+    "item_id": "d-sv10-231",
+    "nome": "Team Rocket's Mewtwo ex 231/182",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 570.89,
+    "precoFim": 570.89,
+    "dataFim": "2026-12-31",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-sv10-230",
+    "nome": "Ethan's Ho-Oh ex 230/182",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 284.34,
+    "precoFim": 284.34,
+    "dataFim": "2026-12-31",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-sv10-229",
+    "nome": "Team Rocket's Moltres ex 229/182",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 275.08,
+    "precoFim": 275.08,
+    "dataFim": "2026-12-31",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-sv10-232",
+    "nome": "Cynthia's Garchomp ex 232/182",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 253.68,
+    "precoFim": 253.68,
+    "dataFim": "2026-12-31",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-sv10-233",
+    "nome": "Team Rocket's Nidoking ex 233/182",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 173.8,
+    "precoFim": 173.8,
+    "dataFim": "2026-12-31",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-sv8pt5-3",
+    "nome": "Pinsir 3/131",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Comprar",
+    "score": 71,
+    "precoRef": 0.13,
+    "precoFim": 2.99,
+    "dataFim": "2026-12-31",
+    "moeda": "USD",
+    "retorno": 2200.0,
+    "acertou": true
+   },
+   {
+    "item_id": "d-sv8-239",
+    "nome": "Latias ex 239/191",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 57,
+    "precoRef": 125.0,
+    "precoFim": 125.0,
+    "dataFim": "2026-12-31",
+    "moeda": "USD",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "ex1",
+    "nome": "Umbreon VMAX Alt Art 215/203",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Comprar",
+    "score": 79,
+    "precoRef": 1350.0,
+    "precoFim": 950.0,
+    "dataFim": "2026-12-31",
+    "moeda": "USD",
+    "retorno": -29.6,
+    "acertou": false
+   },
    {
     "item_id": "d-me5-4",
     "nome": "Lurantis ex 4/84",
@@ -29624,7 +29862,7 @@
     "score": 43,
     "precoRef": 2.68,
     "precoFim": 2.68,
-    "dataFim": "2026-12-28",
+    "dataFim": "2026-12-31",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -29708,7 +29946,7 @@
     "score": 40,
     "precoRef": 1.69,
     "precoFim": 1.69,
-    "dataFim": "2026-12-28",
+    "dataFim": "2026-12-31",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -29974,7 +30212,7 @@
     "score": 52,
     "precoRef": 55.0,
     "precoFim": 25.0,
-    "dataFim": "2026-12-22",
+    "dataFim": "2026-12-31",
     "moeda": "USD",
     "retorno": -54.5,
     "acertou": null
@@ -30268,7 +30506,7 @@
     "score": 79,
     "precoRef": 1350.0,
     "precoFim": 950.0,
-    "dataFim": "2026-12-24",
+    "dataFim": "2026-12-31",
     "moeda": "USD",
     "retorno": -29.6,
     "acertou": false
@@ -31003,9 +31241,9 @@
    }
   ],
   "pendentes": {
-   "n": 116,
-   "diasParaPrimeira": 1
+   "n": 58,
+   "diasParaPrimeira": 31
   },
-  "totalPrevisoes": 5877
+  "totalPrevisoes": 5935
  }
 }
