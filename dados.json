@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-31",
+ "geradoEm": "2027-01-01",
  "capacidades": {
   "poketrace": {
    "eu_market": false,
@@ -34,8 +34,8 @@
    "img": "https://images.scrydex.com/pokemon/me5-logo/logo",
    "origem": "manual",
    "racio": null,
-   "score": 47,
-   "veredito": "Evitar",
+   "score": 53,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -46,7 +46,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -56,7 +56,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -66,14 +66,14 @@
       "max": 10
      }
     },
-    "base": 33,
+    "base": 37,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -84,7 +84,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -104,9 +104,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -135,7 +135,7 @@
    "img": "https://images.scrydex.com/pokemon/me5-logo/logo",
    "origem": "manual",
    "racio": null,
-   "score": 41,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -147,7 +147,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -157,7 +157,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -167,14 +167,14 @@
       "max": 10
      }
     },
-    "base": 29,
+    "base": 33,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 12,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -185,7 +185,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -205,9 +205,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -236,7 +236,7 @@
    "img": "https://images.scrydex.com/pokemon/me5-4/large",
    "origem": "manual",
    "racio": 1,
-   "score": 32,
+   "score": 37,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": -22.6530612244898,
@@ -248,7 +248,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 10,
       "estado": "ok",
       "max": 30
      },
@@ -258,7 +258,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -268,14 +268,14 @@
       "max": 10
      }
     },
-    "base": 31.673469387755098,
+    "base": 36.6734693877551,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 3.6734693877551,
-     "escassez": 7,
+     "escassez": 10,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -286,7 +286,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -306,9 +306,9 @@
        "max": 2
       }
      },
-     "base": 6,
+     "base": 8,
      "baseMax": 25,
-     "total": 7
+     "total": 10
     }
    },
    "precoAtual": 1.895,
@@ -846,6 +846,11 @@
      "data": "2026-12-31",
      "fonte": "auto",
      "preco": 1.895
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 1.895
     }
    ]
   },
@@ -868,7 +873,7 @@
    "img": "https://images.scrydex.com/pokemon/me5-5/large",
    "origem": "manual",
    "racio": 1,
-   "score": 58,
+   "score": 63,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 607.142857142857,
@@ -880,7 +885,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 10,
       "estado": "ok",
       "max": 30
      },
@@ -890,7 +895,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -900,14 +905,14 @@
       "max": 10
      }
     },
-    "base": 58,
+    "base": 63,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 7,
+     "escassez": 10,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -918,7 +923,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -938,9 +943,9 @@
        "max": 2
       }
      },
-     "base": 6,
+     "base": 8,
      "baseMax": 25,
-     "total": 7
+     "total": 10
     }
    },
    "precoAtual": 0.99,
@@ -1000,7 +1005,7 @@
    "img": "https://images.scrydex.com/pokemon/me5-2/large",
    "origem": "manual",
    "racio": 1,
-   "score": 58,
+   "score": 63,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 1081.8181818181818,
@@ -1012,7 +1017,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 10,
       "estado": "ok",
       "max": 30
      },
@@ -1022,7 +1027,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -1032,14 +1037,14 @@
       "max": 10
      }
     },
-    "base": 58,
+    "base": 63,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 7,
+     "escassez": 10,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -1050,7 +1055,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -1070,9 +1075,9 @@
        "max": 2
       }
      },
-     "base": 6,
+     "base": 8,
      "baseMax": 25,
-     "total": 7
+     "total": 10
     }
    },
    "precoAtual": 1.3,
@@ -1172,7 +1177,7 @@
    "img": "https://images.scrydex.com/pokemon/me5-1/large",
    "origem": "manual",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -1184,7 +1189,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -1194,7 +1199,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -1204,14 +1209,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -1222,7 +1227,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -1242,9 +1247,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -1273,7 +1278,7 @@
    "img": "https://images.scrydex.com/pokemon/me5-3/large",
    "origem": "manual",
    "racio": 1,
-   "score": 43,
+   "score": 48,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": 0.0,
@@ -1285,7 +1290,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 10,
       "estado": "ok",
       "max": 30
      },
@@ -1295,7 +1300,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -1305,14 +1310,14 @@
       "max": 10
      }
     },
-    "base": 43.0,
+    "base": 48.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 7,
+     "escassez": 10,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -1323,7 +1328,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -1343,9 +1348,9 @@
        "max": 2
       }
      },
-     "base": 6,
+     "base": 8,
      "baseMax": 25,
-     "total": 7
+     "total": 10
     }
    },
    "precoAtual": 0.99,
@@ -1505,8 +1510,8 @@
    "img": "https://images.scrydex.com/pokemon/me4-logo/logo",
    "origem": "manual",
    "racio": null,
-   "score": 47,
-   "veredito": "Evitar",
+   "score": 53,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -1517,7 +1522,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -1527,7 +1532,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -1537,14 +1542,14 @@
       "max": 10
      }
     },
-    "base": 33,
+    "base": 37,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -1555,7 +1560,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -1575,9 +1580,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -1606,7 +1611,7 @@
    "img": "https://images.scrydex.com/pokemon/me4-logo/logo",
    "origem": "manual",
    "racio": null,
-   "score": 41,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -1618,7 +1623,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -1628,7 +1633,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -1638,14 +1643,14 @@
       "max": 10
      }
     },
-    "base": 29,
+    "base": 33,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 12,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -1656,7 +1661,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -1676,9 +1681,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -1707,8 +1712,8 @@
    "img": "https://images.scrydex.com/pokemon/me3-logo/logo",
    "origem": "manual",
    "racio": null,
-   "score": 47,
-   "veredito": "Evitar",
+   "score": 53,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -1719,7 +1724,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -1729,7 +1734,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -1739,14 +1744,14 @@
       "max": 10
      }
     },
-    "base": 33,
+    "base": 37,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -1757,7 +1762,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -1777,9 +1782,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -1808,7 +1813,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-logo/logo",
    "origem": "manual",
    "racio": null,
-   "score": 41,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -1820,7 +1825,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -1830,7 +1835,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -1840,14 +1845,14 @@
       "max": 10
      }
     },
-    "base": 29,
+    "base": 33,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 12,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -1858,7 +1863,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -1878,9 +1883,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -1909,7 +1914,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-15/large",
    "origem": "manual",
    "racio": null,
-   "score": 43,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": 0.0,
@@ -1921,7 +1926,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -1931,7 +1936,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -1941,14 +1946,14 @@
       "max": 10
      }
     },
-    "base": 43.0,
+    "base": 47.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -1959,7 +1964,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -1979,9 +1984,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": 0.99,
@@ -2209,6 +2214,11 @@
      "data": "2026-12-29",
      "fonte": "auto",
      "preco": 0.99
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 0.99
     }
    ]
   },
@@ -2231,7 +2241,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-16/large",
    "origem": "manual",
    "racio": 1,
-   "score": 43,
+   "score": 48,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": 0.0,
@@ -2243,7 +2253,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 10,
       "estado": "ok",
       "max": 30
      },
@@ -2253,7 +2263,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -2263,14 +2273,14 @@
       "max": 10
      }
     },
-    "base": 43.0,
+    "base": 48.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 7,
+     "escassez": 10,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -2281,7 +2291,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -2301,9 +2311,9 @@
        "max": 2
       }
      },
-     "base": 6,
+     "base": 8,
      "baseMax": 25,
-     "total": 7
+     "total": 10
     }
    },
    "precoAtual": 2.68,
@@ -2538,7 +2548,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-7/large",
    "origem": "manual",
    "racio": 1,
-   "score": 43,
+   "score": 48,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": 0.0,
@@ -2550,7 +2560,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 10,
       "estado": "ok",
       "max": 30
      },
@@ -2560,7 +2570,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -2570,14 +2580,14 @@
       "max": 10
      }
     },
-    "base": 43.0,
+    "base": 48.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 7,
+     "escassez": 10,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -2588,7 +2598,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -2608,9 +2618,9 @@
        "max": 2
       }
      },
-     "base": 6,
+     "base": 8,
      "baseMax": 25,
-     "total": 7
+     "total": 10
     }
    },
    "precoAtual": 0.99,
@@ -2800,7 +2810,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-1/large",
    "origem": "manual",
    "racio": null,
-   "score": 58,
+   "score": 62,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 50.000000000000014,
@@ -2812,7 +2822,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -2822,7 +2832,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -2832,14 +2842,14 @@
       "max": 10
      }
     },
-    "base": 58,
+    "base": 62,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -2850,7 +2860,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -2870,9 +2880,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": 1.485,
@@ -2972,7 +2982,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-8/large",
    "origem": "manual",
    "racio": 1,
-   "score": 43,
+   "score": 48,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": 0.0,
@@ -2984,7 +2994,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 10,
       "estado": "ok",
       "max": 30
      },
@@ -2994,7 +3004,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -3004,14 +3014,14 @@
       "max": 10
      }
     },
-    "base": 43.0,
+    "base": 48.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 7,
+     "escassez": 10,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -3022,7 +3032,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -3042,9 +3052,9 @@
        "max": 2
       }
      },
-     "base": 6,
+     "base": 8,
      "baseMax": 25,
-     "total": 7
+     "total": 10
     }
    },
    "precoAtual": 0.99,
@@ -3164,7 +3174,7 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-logo/logo",
    "origem": "manual",
    "racio": null,
-   "score": 41,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -3176,7 +3186,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -3186,7 +3196,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -3196,14 +3206,14 @@
       "max": 10
      }
     },
-    "base": 29,
+    "base": 33,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -3214,7 +3224,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -3234,9 +3244,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -3265,7 +3275,7 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-logo/logo",
    "origem": "manual",
    "racio": null,
-   "score": 36,
+   "score": 41,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -3277,7 +3287,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -3287,7 +3297,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -3297,14 +3307,14 @@
       "max": 10
      }
     },
-    "base": 25,
+    "base": 29,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 12,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -3315,7 +3325,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -3335,9 +3345,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -3366,7 +3376,7 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-4/large",
    "origem": "manual",
    "racio": 1,
-   "score": 55,
+   "score": 59,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 224.48979591836738,
@@ -3378,7 +3388,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 30
      },
@@ -3388,7 +3398,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -3398,14 +3408,14 @@
       "max": 10
      }
     },
-    "base": 55,
+    "base": 59,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 4,
+     "escassez": 6,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -3416,7 +3426,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -3436,9 +3446,9 @@
        "max": 2
       }
      },
-     "base": 3,
+     "base": 5,
      "baseMax": 25,
-     "total": 4
+     "total": 6
     }
    },
    "precoAtual": 1.59,
@@ -3598,7 +3608,7 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-5/large",
    "origem": "manual",
    "racio": 1,
-   "score": 40,
+   "score": 44,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": 0.0,
@@ -3610,7 +3620,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 30
      },
@@ -3620,7 +3630,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -3630,14 +3640,14 @@
       "max": 10
      }
     },
-    "base": 40.0,
+    "base": 44.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 4,
+     "escassez": 6,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -3648,7 +3658,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -3668,9 +3678,9 @@
        "max": 2
       }
      },
-     "base": 3,
+     "base": 5,
      "baseMax": 25,
-     "total": 4
+     "total": 6
     }
    },
    "precoAtual": 1.49,
@@ -3865,7 +3875,7 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-2/large",
    "origem": "manual",
    "racio": 1,
-   "score": 40,
+   "score": 44,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": 0.0,
@@ -3877,7 +3887,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 30
      },
@@ -3887,7 +3897,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -3897,14 +3907,14 @@
       "max": 10
      }
     },
-    "base": 40.0,
+    "base": 44.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 4,
+     "escassez": 6,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -3915,7 +3925,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -3935,9 +3945,9 @@
        "max": 2
       }
      },
-     "base": 3,
+     "base": 5,
      "baseMax": 25,
-     "total": 4
+     "total": 6
     }
    },
    "precoAtual": 1.69,
@@ -4085,6 +4095,11 @@
      "data": "2026-12-31",
      "fonte": "auto",
      "preco": 1.69
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 1.69
     }
    ]
   },
@@ -4107,7 +4122,7 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-1/large",
    "origem": "manual",
    "racio": 1,
-   "score": 55,
+   "score": 59,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 1011.1111111111112,
@@ -4119,7 +4134,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 30
      },
@@ -4129,7 +4144,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -4139,14 +4154,14 @@
       "max": 10
      }
     },
-    "base": 55,
+    "base": 59,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 4,
+     "escassez": 6,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -4157,7 +4172,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -4177,9 +4192,9 @@
        "max": 2
       }
      },
-     "base": 3,
+     "base": 5,
      "baseMax": 25,
-     "total": 4
+     "total": 6
     }
    },
    "precoAtual": 2.0,
@@ -4344,7 +4359,7 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-3/large",
    "origem": "manual",
    "racio": 1,
-   "score": 40,
+   "score": 44,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": 0.0,
@@ -4356,7 +4371,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 30
      },
@@ -4366,7 +4381,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -4376,14 +4391,14 @@
       "max": 10
      }
     },
-    "base": 40.0,
+    "base": 44.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 4,
+     "escassez": 6,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -4394,7 +4409,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -4414,9 +4429,9 @@
        "max": 2
       }
      },
-     "base": 3,
+     "base": 5,
      "baseMax": 25,
-     "total": 4
+     "total": 6
     }
    },
    "precoAtual": 2.1,
@@ -4616,7 +4631,7 @@
    "img": "https://images.pokemontcg.io/me2/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 57,
+   "score": 63,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -4628,7 +4643,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 12,
+      "v": 14,
       "estado": "ok",
       "max": 30
      },
@@ -4638,7 +4653,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -4648,14 +4663,14 @@
       "max": 10
      }
     },
-    "base": 40,
+    "base": 44,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 12,
+     "escassez": 14,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -4666,7 +4681,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -4686,9 +4701,9 @@
        "max": 2
       }
      },
-     "base": 9,
+     "base": 11,
      "baseMax": 23,
-     "total": 12
+     "total": 14
     }
    },
    "precoAtual": null,
@@ -4717,7 +4732,7 @@
    "img": "https://images.pokemontcg.io/me2/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 51,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -4729,7 +4744,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 12,
+      "v": 14,
       "estado": "ok",
       "max": 30
      },
@@ -4739,7 +4754,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -4749,14 +4764,14 @@
       "max": 10
      }
     },
-    "base": 36,
+    "base": 40,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 12,
+     "escassez": 14,
      "procura": 12,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -4767,7 +4782,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -4787,9 +4802,9 @@
        "max": 2
       }
      },
-     "base": 9,
+     "base": 11,
      "baseMax": 23,
-     "total": 12
+     "total": 14
     }
    },
    "precoAtual": null,
@@ -4818,7 +4833,7 @@
    "img": "https://images.pokemontcg.io/me2/4_hires.png",
    "origem": "manual",
    "racio": 1,
-   "score": 65,
+   "score": 69,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 181.66666666666663,
@@ -4830,7 +4845,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 12,
+      "v": 14,
       "estado": "ok",
       "max": 30
      },
@@ -4840,7 +4855,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -4850,14 +4865,14 @@
       "max": 10
      }
     },
-    "base": 65,
+    "base": 69,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 12,
+     "escassez": 14,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -4868,7 +4883,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -4888,9 +4903,9 @@
        "max": 2
       }
      },
-     "base": 10,
+     "base": 12,
      "baseMax": 25,
-     "total": 12
+     "total": 14
     }
    },
    "precoAtual": 1.69,
@@ -5305,7 +5320,7 @@
    "img": "https://images.pokemontcg.io/me2/5_hires.png",
    "origem": "manual",
    "racio": 1,
-   "score": 35,
+   "score": 39,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": -89.26174496644296,
@@ -5317,7 +5332,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 12,
+      "v": 14,
       "estado": "ok",
       "max": 30
      },
@@ -5327,7 +5342,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -5337,14 +5352,14 @@
       "max": 10
      }
     },
-    "base": 35,
+    "base": 39,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 0,
-     "escassez": 12,
+     "escassez": 14,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -5355,7 +5370,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -5375,9 +5390,9 @@
        "max": 2
       }
      },
-     "base": 10,
+     "base": 12,
      "baseMax": 25,
-     "total": 12
+     "total": 14
     }
    },
    "precoAtual": 0.16,
@@ -5752,7 +5767,7 @@
    "img": "https://images.pokemontcg.io/me2/2_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 65,
+   "score": 69,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 729.1666666666667,
@@ -5764,7 +5779,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 12,
+      "v": 14,
       "estado": "ok",
       "max": 30
      },
@@ -5774,7 +5789,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -5784,14 +5799,14 @@
       "max": 10
      }
     },
-    "base": 65,
+    "base": 69,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 12,
+     "escassez": 14,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -5802,7 +5817,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -5822,9 +5837,9 @@
        "max": 2
       }
      },
-     "base": 9,
+     "base": 11,
      "baseMax": 23,
-     "total": 12
+     "total": 14
     }
    },
    "precoAtual": 1.99,
@@ -6244,7 +6259,7 @@
    "img": "https://images.pokemontcg.io/me2/1_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 50,
+   "score": 54,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -6256,7 +6271,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 12,
+      "v": 14,
       "estado": "ok",
       "max": 30
      },
@@ -6266,7 +6281,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -6276,14 +6291,14 @@
       "max": 10
      }
     },
-    "base": 50.0,
+    "base": 54.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 12,
+     "escassez": 14,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -6294,7 +6309,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -6314,9 +6329,9 @@
        "max": 2
       }
      },
-     "base": 9,
+     "base": 11,
      "baseMax": 23,
-     "total": 12
+     "total": 14
     }
    },
    "precoAtual": 0.99,
@@ -6726,19 +6741,19 @@
    "img": "https://images.pokemontcg.io/me2/3_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 37,
-   "veredito": "Evitar",
+   "score": 69,
+   "veredito": "Acompanhar",
    "detalhe": {
-    "tendencia": -26.923076923076927,
+    "tendencia": 637.0370370370371,
     "tendencia_estado": "ok",
     "fatores": {
      "tendencia": {
-      "v": 1.5384615384615365,
+      "v": 30,
       "estado": "ok",
       "max": 30
      },
      "escassez": {
-      "v": 12,
+      "v": 14,
       "estado": "ok",
       "max": 30
      },
@@ -6748,7 +6763,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -6758,14 +6773,14 @@
       "max": 10
      }
     },
-    "base": 36.53846153846153,
+    "base": 69,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
-     "tendencia": 1.5384615384615365,
-     "escassez": 12,
+     "tendencia": 30,
+     "escassez": 14,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -6776,7 +6791,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -6796,12 +6811,12 @@
        "max": 2
       }
      },
-     "base": 9,
+     "base": 11,
      "baseMax": 23,
-     "total": 12
+     "total": 14
     }
    },
-   "precoAtual": 0.19,
+   "precoAtual": 1.99,
    "moeda": "USD",
    "confianca": 100,
    "campos_auto": [],
@@ -7161,6 +7176,11 @@
      "data": "2026-12-27",
      "fonte": "auto",
      "preco": 0.19
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 1.99
     }
    ]
   },
@@ -7183,7 +7203,7 @@
    "img": "https://images.pokemontcg.io/me1/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 60,
+   "score": 67,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -7195,7 +7215,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -7205,7 +7225,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -7215,14 +7235,14 @@
       "max": 10
      }
     },
-    "base": 42,
+    "base": 47,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -7233,7 +7253,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -7253,9 +7273,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": null,
@@ -7290,7 +7310,7 @@
    "img": "https://images.pokemontcg.io/me1/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 54,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -7302,7 +7322,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -7312,7 +7332,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -7322,14 +7342,14 @@
       "max": 10
      }
     },
-    "base": 38,
+    "base": 43,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 12,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -7340,7 +7360,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -7360,9 +7380,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": null,
@@ -7397,8 +7417,8 @@
    "img": "https://images.pokemontcg.io/me1/5_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 67,
-   "veredito": "Acompanhar",
+   "score": 72,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": 50.0,
     "tendencia_estado": "ok",
@@ -7409,7 +7429,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -7419,7 +7439,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -7429,14 +7449,14 @@
       "max": 10
      }
     },
-    "base": 67,
+    "base": 72,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -7447,7 +7467,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -7467,9 +7487,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 0.09,
@@ -7845,7 +7865,7 @@
    "img": "https://images.pokemontcg.io/me1/4_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 42,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": -20.83333333333333,
@@ -7857,7 +7877,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -7867,7 +7887,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -7877,14 +7897,14 @@
       "max": 10
      }
     },
-    "base": 41.583333333333336,
+    "base": 46.583333333333336,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 4.583333333333336,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -7895,7 +7915,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -7915,9 +7935,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 0.19,
@@ -8293,7 +8313,7 @@
    "img": "https://images.pokemontcg.io/me1/2_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 50,
+   "score": 55,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": -3.3333333333333366,
@@ -8305,7 +8325,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -8315,7 +8335,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -8325,14 +8345,14 @@
       "max": 10
      }
     },
-    "base": 50.33333333333333,
+    "base": 55.33333333333333,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 13.333333333333332,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -8343,7 +8363,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -8363,9 +8383,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 0.29,
@@ -8741,8 +8761,8 @@
    "img": "https://images.pokemontcg.io/me1/1_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 67,
-   "veredito": "Acompanhar",
+   "score": 72,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": 57.89473684210525,
     "tendencia_estado": "ok",
@@ -8753,7 +8773,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -8763,7 +8783,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -8773,14 +8793,14 @@
       "max": 10
      }
     },
-    "base": 67,
+    "base": 72,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -8791,7 +8811,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -8811,9 +8831,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 0.6,
@@ -9189,7 +9209,7 @@
    "img": "https://images.pokemontcg.io/me1/3_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 52,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -9201,7 +9221,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -9211,7 +9231,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -9221,14 +9241,14 @@
       "max": 10
      }
     },
-    "base": 52.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -9239,7 +9259,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -9259,9 +9279,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 0.79,
@@ -9687,8 +9707,8 @@
    "img": "https://images.pokemontcg.io/zsv10pt5/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 66,
-   "veredito": "Acompanhar",
+   "score": 73,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -9699,7 +9719,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -9709,7 +9729,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -9719,14 +9739,14 @@
       "max": 10
      }
     },
-    "base": 46,
+    "base": 51,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -9737,7 +9757,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -9757,9 +9777,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": null,
@@ -9794,7 +9814,7 @@
    "img": "https://images.pokemontcg.io/zsv10pt5/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 60,
+   "score": 67,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -9806,7 +9826,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -9816,7 +9836,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -9826,14 +9846,14 @@
       "max": 10
      }
     },
-    "base": 42,
+    "base": 47,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 12,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -9844,7 +9864,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -9864,9 +9884,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": null,
@@ -9901,8 +9921,8 @@
    "img": "https://images.pokemontcg.io/rsv10pt5/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 66,
-   "veredito": "Acompanhar",
+   "score": 73,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -9913,7 +9933,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -9923,7 +9943,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -9933,14 +9953,14 @@
       "max": 10
      }
     },
-    "base": 46,
+    "base": 51,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -9951,7 +9971,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -9971,9 +9991,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": null,
@@ -10008,7 +10028,7 @@
    "img": "https://images.pokemontcg.io/rsv10pt5/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 60,
+   "score": 67,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -10020,7 +10040,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -10030,7 +10050,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -10040,14 +10060,14 @@
       "max": 10
      }
     },
-    "base": 42,
+    "base": 47,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 12,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -10058,7 +10078,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -10078,9 +10098,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": null,
@@ -10115,8 +10135,8 @@
    "img": "https://images.pokemontcg.io/sv10/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 66,
-   "veredito": "Acompanhar",
+   "score": 73,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -10127,7 +10147,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -10137,7 +10157,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -10147,14 +10167,14 @@
       "max": 10
      }
     },
-    "base": 46,
+    "base": 51,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -10165,7 +10185,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -10185,9 +10205,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": null,
@@ -10222,7 +10242,7 @@
    "img": "https://images.pokemontcg.io/sv10/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 60,
+   "score": 67,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -10234,7 +10254,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -10244,7 +10264,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -10254,14 +10274,14 @@
       "max": 10
      }
     },
-    "base": 42,
+    "base": 47,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 12,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -10272,7 +10292,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -10292,9 +10312,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": null,
@@ -10329,7 +10349,7 @@
    "img": "https://images.pokemontcg.io/sv10/231_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -10341,7 +10361,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -10351,7 +10371,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -10361,14 +10381,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -10379,7 +10399,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -10399,9 +10419,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 570.89,
@@ -10817,7 +10837,7 @@
    "img": "https://images.pokemontcg.io/sv10/230_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -10829,7 +10849,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -10839,7 +10859,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -10849,14 +10869,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -10867,7 +10887,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -10887,13 +10907,13 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
-   "precoAtual": 284.34,
-   "moeda": "EUR",
+   "precoAtual": 109.99,
+   "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -11308,6 +11328,11 @@
      "data": "2026-12-31",
      "fonte": "auto",
      "preco": 284.34
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 109.99
     }
    ]
   },
@@ -11330,7 +11355,7 @@
    "img": "https://images.pokemontcg.io/sv10/229_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -11342,7 +11367,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -11352,7 +11377,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -11362,14 +11387,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -11380,7 +11405,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -11400,9 +11425,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 275.08,
@@ -11813,7 +11838,7 @@
    "img": "https://images.pokemontcg.io/sv10/232_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -11825,7 +11850,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -11835,7 +11860,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -11845,14 +11870,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -11863,7 +11888,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -11883,9 +11908,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 253.68,
@@ -12271,7 +12296,7 @@
    "img": "https://images.pokemontcg.io/sv10/233_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -12283,7 +12308,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -12293,7 +12318,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -12303,14 +12328,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -12321,7 +12346,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -12341,9 +12366,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 173.8,
@@ -12784,7 +12809,7 @@
    "img": "https://images.pokemontcg.io/sv9/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 60,
+   "score": 67,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -12796,7 +12821,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -12806,7 +12831,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -12816,14 +12841,14 @@
       "max": 10
      }
     },
-    "base": 42,
+    "base": 47,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -12834,7 +12859,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -12854,9 +12879,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": null,
@@ -12891,7 +12916,7 @@
    "img": "https://images.pokemontcg.io/sv9/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 54,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
@@ -12903,7 +12928,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -12913,7 +12938,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -12923,14 +12948,14 @@
       "max": 10
      }
     },
-    "base": 38,
+    "base": 43,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 12,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
@@ -12941,7 +12966,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -12961,9 +12986,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": null,
@@ -12998,7 +13023,7 @@
    "img": "https://images.pokemontcg.io/sv9/184_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 52,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -13010,7 +13035,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -13020,7 +13045,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -13030,14 +13055,14 @@
       "max": 10
      }
     },
-    "base": 52.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -13048,7 +13073,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -13068,9 +13093,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 98.08,
@@ -13486,7 +13511,7 @@
    "img": "https://images.pokemontcg.io/sv9/187_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 52,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -13498,7 +13523,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -13508,7 +13533,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -13518,14 +13543,14 @@
       "max": 10
      }
     },
-    "base": 52.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -13536,7 +13561,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -13556,9 +13581,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 25.0,
@@ -13984,7 +14009,7 @@
    "img": "https://images.pokemontcg.io/sv9/185_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 52,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -13996,7 +14021,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -14006,7 +14031,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -14016,14 +14041,14 @@
       "max": 10
      }
     },
-    "base": 52.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -14034,7 +14059,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -14054,9 +14079,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 49.39,
@@ -14472,7 +14497,7 @@
    "img": "https://images.pokemontcg.io/sv9/183_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 52,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -14484,7 +14509,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -14494,7 +14519,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -14504,14 +14529,14 @@
       "max": 10
      }
     },
-    "base": 52.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -14522,7 +14547,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -14542,13 +14567,13 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
-   "precoAtual": 38.26,
-   "moeda": "EUR",
+   "precoAtual": 19.15,
+   "moeda": "USD",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -14948,6 +14973,11 @@
      "data": "2026-12-29",
      "fonte": "auto",
      "preco": 38.26
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 19.15
     }
    ]
   },
@@ -14970,7 +15000,7 @@
    "img": "https://images.pokemontcg.io/sv9/186_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 52,
+   "score": 57,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -14982,7 +15012,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 14,
+      "v": 17,
       "estado": "ok",
       "max": 30
      },
@@ -14992,7 +15022,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -15002,14 +15032,14 @@
       "max": 10
      }
     },
-    "base": 52.0,
+    "base": 57.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 14,
+     "escassez": 17,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -15020,7 +15050,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -15040,9 +15070,9 @@
        "max": 2
       }
      },
-     "base": 11,
+     "base": 13,
      "baseMax": 23,
-     "total": 14
+     "total": 17
     }
    },
    "precoAtual": 36.0,
@@ -15435,7 +15465,7 @@
    "proc": 4,
    "links": [],
    "notas": "",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "especial",
    "pop_psa10": null,
@@ -15443,8 +15473,8 @@
    "img": "https://images.pokemontcg.io/sv8pt5/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 66,
-   "veredito": "Acompanhar",
+   "score": 81,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -15455,7 +15485,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 27,
       "estado": "ok",
       "max": 30
      },
@@ -15465,7 +15495,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -15475,25 +15505,25 @@
       "max": 10
      }
     },
-    "base": 46,
+    "base": 57,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 27,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -15513,9 +15543,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 21,
      "baseMax": 23,
-     "total": 18
+     "total": 27
     }
    },
    "precoAtual": null,
@@ -15542,7 +15572,7 @@
    "proc": 3,
    "links": [],
    "notas": "",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "especial",
    "pop_psa10": null,
@@ -15550,8 +15580,8 @@
    "img": "https://images.pokemontcg.io/sv8pt5/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 60,
-   "veredito": "Acompanhar",
+   "score": 76,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -15562,7 +15592,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 27,
       "estado": "ok",
       "max": 30
      },
@@ -15572,7 +15602,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -15582,25 +15612,25 @@
       "max": 10
      }
     },
-    "base": 42,
+    "base": 53,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 27,
      "procura": 12,
-     "idade": 2,
+     "idade": 4,
      "tipo": 10
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -15620,9 +15650,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 21,
      "baseMax": 23,
-     "total": 18
+     "total": 27
     }
    },
    "precoAtual": null,
@@ -15649,7 +15679,7 @@
    "proc": 4,
    "links": [],
    "notas": "Double Rare",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "especial",
    "pop_psa10": null,
@@ -15657,7 +15687,7 @@
    "img": "https://images.pokemontcg.io/sv8pt5/6_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 71,
+   "score": 82,
    "veredito": "Comprar",
    "detalhe": {
     "tendencia": 61.19402985074627,
@@ -15669,7 +15699,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 27,
       "estado": "ok",
       "max": 30
      },
@@ -15679,7 +15709,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -15689,25 +15719,25 @@
       "max": 10
      }
     },
-    "base": 71,
+    "base": 82,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 18,
+     "escassez": 27,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -15727,9 +15757,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 21,
      "baseMax": 23,
-     "total": 18
+     "total": 27
     }
    },
    "precoAtual": 4.32,
@@ -16117,7 +16147,7 @@
    "proc": 4,
    "links": [],
    "notas": "Rare",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "especial",
    "pop_psa10": null,
@@ -16125,7 +16155,7 @@
    "img": "https://images.pokemontcg.io/sv8pt5/8_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 71,
+   "score": 82,
    "veredito": "Comprar",
    "detalhe": {
     "tendencia": 560.0,
@@ -16137,7 +16167,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 27,
       "estado": "ok",
       "max": 30
      },
@@ -16147,7 +16177,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -16157,25 +16187,25 @@
       "max": 10
      }
     },
-    "base": 71,
+    "base": 82,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 18,
+     "escassez": 27,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -16195,9 +16225,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 21,
      "baseMax": 23,
-     "total": 18
+     "total": 27
     }
    },
    "precoAtual": 0.99,
@@ -16585,7 +16615,7 @@
    "proc": 4,
    "links": [],
    "notas": "Uncommon",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "especial",
    "pop_psa10": null,
@@ -16593,7 +16623,7 @@
    "img": "https://images.pokemontcg.io/sv8pt5/2_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 71,
+   "score": 82,
    "veredito": "Comprar",
    "detalhe": {
     "tendencia": 133.33333333333337,
@@ -16605,7 +16635,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 27,
       "estado": "ok",
       "max": 30
      },
@@ -16615,7 +16645,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -16625,25 +16655,25 @@
       "max": 10
      }
     },
-    "base": 71,
+    "base": 82,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 30,
-     "escassez": 18,
+     "escassez": 27,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -16663,9 +16693,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 21,
      "baseMax": 23,
-     "total": 18
+     "total": 27
     }
    },
    "precoAtual": 0.07,
@@ -17063,7 +17093,7 @@
    "proc": 4,
    "links": [],
    "notas": "Common",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "especial",
    "pop_psa10": null,
@@ -17071,7 +17101,7 @@
    "img": "https://images.pokemontcg.io/sv8pt5/3_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 67,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -17083,7 +17113,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 27,
       "estado": "ok",
       "max": 30
      },
@@ -17093,7 +17123,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -17103,25 +17133,25 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 67.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 27,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -17141,9 +17171,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 21,
      "baseMax": 23,
-     "total": 18
+     "total": 27
     }
    },
    "precoAtual": 2.99,
@@ -17531,7 +17561,7 @@
    "proc": 4,
    "links": [],
    "notas": "Common",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "especial",
    "pop_psa10": null,
@@ -17539,8 +17569,8 @@
    "img": "https://images.pokemontcg.io/sv8pt5/1_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 41,
-   "veredito": "Evitar",
+   "score": 52,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": -94.63087248322147,
     "tendencia_estado": "ok",
@@ -17551,7 +17581,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 27,
       "estado": "ok",
       "max": 30
      },
@@ -17561,7 +17591,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -17571,25 +17601,25 @@
       "max": 10
      }
     },
-    "base": 41,
+    "base": 52,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 0,
-     "escassez": 18,
+     "escassez": 27,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -17609,9 +17639,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 21,
      "baseMax": 23,
-     "total": 18
+     "total": 27
     }
    },
    "precoAtual": 0.08,
@@ -18009,7 +18039,7 @@
    "proc": 4,
    "links": [],
    "notas": "",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18017,8 +18047,8 @@
    "img": "https://images.pokemontcg.io/sv8/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 67,
-   "veredito": "Acompanhar",
+   "score": 79,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -18029,7 +18059,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 17,
+      "v": 23,
       "estado": "ok",
       "max": 30
      },
@@ -18039,7 +18069,7 @@
       "max": 20
      },
      "idade": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 10
      },
@@ -18049,20 +18079,20 @@
       "max": 10
      }
     },
-    "base": 47,
+    "base": 55,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 17,
+     "escassez": 23,
      "procura": 16,
-     "idade": 4,
+     "idade": 6,
      "tipo": 10
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
@@ -18087,9 +18117,9 @@
        "max": 2
       }
      },
-     "base": 13,
+     "base": 18,
      "baseMax": 23,
-     "total": 17
+     "total": 23
     }
    },
    "precoAtual": null,
@@ -18116,7 +18146,7 @@
    "proc": 3,
    "links": [],
    "notas": "",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18124,8 +18154,8 @@
    "img": "https://images.pokemontcg.io/sv8/logo.png",
    "origem": "manual",
    "racio": null,
-   "score": 61,
-   "veredito": "Acompanhar",
+   "score": 73,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -18136,7 +18166,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 17,
+      "v": 23,
       "estado": "ok",
       "max": 30
      },
@@ -18146,7 +18176,7 @@
       "max": 20
      },
      "idade": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 10
      },
@@ -18156,20 +18186,20 @@
       "max": 10
      }
     },
-    "base": 43,
+    "base": 51,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 17,
+     "escassez": 23,
      "procura": 12,
-     "idade": 4,
+     "idade": 6,
      "tipo": 10
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
@@ -18194,9 +18224,9 @@
        "max": 2
       }
      },
-     "base": 13,
+     "base": 18,
      "baseMax": 23,
-     "total": 17
+     "total": 23
     }
    },
    "precoAtual": null,
@@ -18223,7 +18253,7 @@
    "proc": 4,
    "links": [],
    "notas": "Special Illustration Rare",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18231,7 +18261,7 @@
    "img": "https://images.pokemontcg.io/sv8/238_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 57,
+   "score": 65,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -18243,7 +18273,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 17,
+      "v": 23,
       "estado": "ok",
       "max": 30
      },
@@ -18253,7 +18283,7 @@
       "max": 20
      },
      "idade": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 10
      },
@@ -18263,20 +18293,20 @@
       "max": 10
      }
     },
-    "base": 57.0,
+    "base": 65.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 17,
+     "escassez": 23,
      "procura": 16,
-     "idade": 4,
+     "idade": 6,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
@@ -18301,9 +18331,9 @@
        "max": 2
       }
      },
-     "base": 13,
+     "base": 18,
      "baseMax": 23,
-     "total": 17
+     "total": 23
     }
    },
    "precoAtual": 126.0,
@@ -18592,6 +18622,11 @@
      "data": "2026-12-29",
      "fonte": "auto",
      "preco": 126.0
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 126.0
     }
    ]
   },
@@ -18606,7 +18641,7 @@
    "proc": 4,
    "links": [],
    "notas": "Special Illustration Rare",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18614,7 +18649,7 @@
    "img": "https://images.pokemontcg.io/sv8/239_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 57,
+   "score": 65,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -18626,7 +18661,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 17,
+      "v": 23,
       "estado": "ok",
       "max": 30
      },
@@ -18636,7 +18671,7 @@
       "max": 20
      },
      "idade": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 10
      },
@@ -18646,20 +18681,20 @@
       "max": 10
      }
     },
-    "base": 57.0,
+    "base": 65.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 17,
+     "escassez": 23,
      "procura": 16,
-     "idade": 4,
+     "idade": 6,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
@@ -18684,9 +18719,9 @@
        "max": 2
       }
      },
-     "base": 13,
+     "base": 18,
      "baseMax": 23,
-     "total": 17
+     "total": 23
     }
    },
    "precoAtual": 125.0,
@@ -18979,7 +19014,7 @@
    "proc": 4,
    "links": [],
    "notas": "Special Illustration Rare",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -18987,7 +19022,7 @@
    "img": "https://images.pokemontcg.io/sv8/237_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 57,
+   "score": 65,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -18999,7 +19034,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 17,
+      "v": 23,
       "estado": "ok",
       "max": 30
      },
@@ -19009,7 +19044,7 @@
       "max": 20
      },
      "idade": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 10
      },
@@ -19019,20 +19054,20 @@
       "max": 10
      }
     },
-    "base": 57.0,
+    "base": 65.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 17,
+     "escassez": 23,
      "procura": 16,
-     "idade": 4,
+     "idade": 6,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
@@ -19057,9 +19092,9 @@
        "max": 2
       }
      },
-     "base": 13,
+     "base": 18,
      "baseMax": 23,
-     "total": 17
+     "total": 23
     }
    },
    "precoAtual": 73.4,
@@ -19348,6 +19383,11 @@
      "data": "2026-12-28",
      "fonte": "auto",
      "preco": 73.4
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 73.4
     }
    ]
   },
@@ -19362,7 +19402,7 @@
    "proc": 4,
    "links": [],
    "notas": "Hyper Rare",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -19370,8 +19410,8 @@
    "img": "https://images.pokemontcg.io/sv8/247_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 62,
-   "veredito": "Acompanhar",
+   "score": 70,
+   "veredito": "Comprar",
    "detalhe": {
     "tendencia": 9.980000000000004,
     "tendencia_estado": "ok",
@@ -19382,7 +19422,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 17,
+      "v": 23,
       "estado": "ok",
       "max": 30
      },
@@ -19392,7 +19432,7 @@
       "max": 20
      },
      "idade": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 10
      },
@@ -19402,20 +19442,20 @@
       "max": 10
      }
     },
-    "base": 61.99,
+    "base": 69.99000000000001,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 19.990000000000002,
-     "escassez": 17,
+     "escassez": 23,
      "procura": 16,
-     "idade": 4,
+     "idade": 6,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
@@ -19440,9 +19480,9 @@
        "max": 2
       }
      },
-     "base": 13,
+     "base": 18,
      "baseMax": 23,
-     "total": 17
+     "total": 23
     }
    },
    "precoAtual": 54.99,
@@ -19745,7 +19785,7 @@
    "proc": 4,
    "links": [],
    "notas": "Special Illustration Rare",
-   "producao": "fim_anunciado",
+   "producao": "fora",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -19753,7 +19793,7 @@
    "img": "https://images.pokemontcg.io/sv8/240_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 57,
+   "score": 65,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -19765,7 +19805,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 17,
+      "v": 23,
       "estado": "ok",
       "max": 30
      },
@@ -19775,7 +19815,7 @@
       "max": 20
      },
      "idade": {
-      "v": 4,
+      "v": 6,
       "estado": "ok",
       "max": 10
      },
@@ -19785,20 +19825,20 @@
       "max": 10
      }
     },
-    "base": 57.0,
+    "base": 65.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 17,
+     "escassez": 23,
      "procura": 16,
-     "idade": 4,
+     "idade": 6,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 5,
+       "v": 10,
        "estado": "ok",
        "max": 10
       },
@@ -19823,9 +19863,9 @@
        "max": 2
       }
      },
-     "base": 13,
+     "base": 18,
      "baseMax": 23,
-     "total": 17
+     "total": 23
     }
    },
    "precoAtual": 22.0,
@@ -20086,7 +20126,7 @@
    "img": "https://images.scrydex.com/pokemon/me4-12/large",
    "origem": "manual",
    "racio": null,
-   "score": 38,
+   "score": 42,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": -9.1324200913242,
@@ -20098,7 +20138,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -20108,7 +20148,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -20118,14 +20158,14 @@
       "max": 10
      }
     },
-    "base": 38.4337899543379,
+    "base": 42.4337899543379,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 10.4337899543379,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -20136,7 +20176,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -20156,9 +20196,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": 1.99,
@@ -20303,7 +20343,7 @@
    "img": "https://images.scrydex.com/pokemon/me4-14/large",
    "origem": "manual",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -20315,7 +20355,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -20325,7 +20365,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -20335,14 +20375,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -20353,7 +20393,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -20373,9 +20413,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -20404,7 +20444,7 @@
    "img": "https://images.scrydex.com/pokemon/me4-3/large",
    "origem": "manual",
    "racio": null,
-   "score": 58,
+   "score": 62,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 29.499999999999993,
@@ -20416,7 +20456,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -20426,7 +20466,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -20436,14 +20476,14 @@
       "max": 10
      }
     },
-    "base": 57.75,
+    "base": 61.75,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 29.749999999999996,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -20454,7 +20494,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -20474,9 +20514,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": 2.59,
@@ -20651,7 +20691,7 @@
    "img": "https://images.scrydex.com/pokemon/me4-2/large",
    "origem": "manual",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -20663,7 +20703,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -20673,7 +20713,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -20683,14 +20723,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -20701,7 +20741,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -20721,9 +20761,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -20752,7 +20792,7 @@
    "img": "https://images.scrydex.com/pokemon/me4-1/large",
    "origem": "manual",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -20764,7 +20804,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -20774,7 +20814,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -20784,14 +20824,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -20802,7 +20842,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -20822,9 +20862,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -20853,7 +20893,7 @@
    "img": "https://images.pokemontcg.io/zsv10pt5/172_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -20865,7 +20905,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -20875,7 +20915,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -20885,14 +20925,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -20903,7 +20943,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -20923,9 +20963,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 551.9,
@@ -21299,6 +21339,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 551.9
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 551.9
     }
    ]
   },
@@ -21321,7 +21366,7 @@
    "img": "https://images.pokemontcg.io/zsv10pt5/171_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -21333,7 +21378,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -21343,7 +21388,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -21353,14 +21398,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -21371,7 +21416,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -21391,9 +21436,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 377.36,
@@ -21727,6 +21772,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 377.36
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 377.36
     }
    ]
   },
@@ -21749,7 +21799,7 @@
    "img": "https://images.pokemontcg.io/zsv10pt5/166_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -21761,7 +21811,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -21771,7 +21821,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -21781,14 +21831,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -21799,7 +21849,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -21819,9 +21869,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 180.61,
@@ -22220,6 +22270,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 180.61
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 180.61
     }
    ]
   },
@@ -22242,7 +22297,7 @@
    "img": "https://images.pokemontcg.io/zsv10pt5/105_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -22254,7 +22309,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -22264,7 +22319,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -22274,14 +22329,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -22292,7 +22347,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -22312,13 +22367,13 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
-   "precoAtual": 99.95,
-   "moeda": "USD",
+   "precoAtual": 95.6,
+   "moeda": "EUR",
    "confianca": 100,
    "campos_auto": [
     "ano",
@@ -22723,6 +22778,11 @@
      "data": "2026-12-31",
      "fonte": "auto",
      "preco": 99.95
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 95.6
     }
    ]
   },
@@ -22745,7 +22805,7 @@
    "img": "https://images.pokemontcg.io/zsv10pt5/165_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -22757,7 +22817,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -22767,7 +22827,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -22777,14 +22837,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -22795,7 +22855,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -22815,9 +22875,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 57.78,
@@ -23186,6 +23246,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 57.78
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 57.78
     }
    ]
   },
@@ -23208,7 +23273,7 @@
    "img": "https://images.pokemontcg.io/rsv10pt5/173_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -23220,7 +23285,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -23230,7 +23295,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -23240,14 +23305,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -23258,7 +23323,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -23278,9 +23343,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 269.65,
@@ -23659,6 +23724,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 269.65
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 269.65
     }
    ]
   },
@@ -23681,7 +23751,7 @@
    "img": "https://images.pokemontcg.io/rsv10pt5/166_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -23693,7 +23763,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -23703,7 +23773,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -23713,14 +23783,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -23731,7 +23801,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -23751,9 +23821,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 146.18,
@@ -24142,6 +24212,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 146.18
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 146.18
     }
    ]
   },
@@ -24164,7 +24239,7 @@
    "img": "https://images.pokemontcg.io/rsv10pt5/169_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -24176,7 +24251,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -24186,7 +24261,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -24196,14 +24271,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -24214,7 +24289,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -24234,9 +24309,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 61.63,
@@ -24625,6 +24700,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 61.63
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 61.63
     }
    ]
   },
@@ -24647,7 +24727,7 @@
    "img": "https://images.pokemontcg.io/rsv10pt5/167_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -24659,7 +24739,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -24669,7 +24749,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -24679,14 +24759,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -24697,7 +24777,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -24717,9 +24797,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 41.9,
@@ -25123,6 +25203,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 41.9
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 41.9
     }
    ]
   },
@@ -25145,7 +25230,7 @@
    "img": "https://images.pokemontcg.io/rsv10pt5/143_hires.png",
    "origem": "manual",
    "racio": null,
-   "score": 56,
+   "score": 61,
    "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": 0.0,
@@ -25157,7 +25242,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 18,
+      "v": 21,
       "estado": "ok",
       "max": 30
      },
@@ -25167,7 +25252,7 @@
       "max": 20
      },
      "idade": {
-      "v": 2,
+      "v": 4,
       "estado": "ok",
       "max": 10
      },
@@ -25177,14 +25262,14 @@
       "max": 10
      }
     },
-    "base": 56.0,
+    "base": 61.0,
     "baseMax": 100,
     "confianca": 100,
     "pontos": {
      "tendencia": 15.0,
-     "escassez": 18,
+     "escassez": 21,
      "procura": 16,
-     "idade": 2,
+     "idade": 4,
      "tipo": 5
     },
     "escassez": {
@@ -25195,7 +25280,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 6,
+       "v": 8,
        "estado": "ok",
        "max": 8
       },
@@ -25215,9 +25300,9 @@
        "max": 2
       }
      },
-     "base": 14,
+     "base": 16,
      "baseMax": 23,
-     "total": 18
+     "total": 21
     }
    },
    "precoAtual": 40.61,
@@ -25581,6 +25666,11 @@
      "data": "2026-12-30",
      "fonte": "auto",
      "preco": 40.61
+    },
+    {
+     "data": "2027-01-01",
+     "fonte": "auto",
+     "preco": 40.61
     }
    ]
   },
@@ -25934,7 +26024,7 @@
    "img": "https://images.scrydex.com/pokemon/me4-4/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -25946,7 +26036,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -25956,7 +26046,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -25966,14 +26056,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -25984,7 +26074,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26004,9 +26094,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -26041,7 +26131,7 @@
    "img": "https://images.scrydex.com/pokemon/me4-5/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -26053,7 +26143,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -26063,7 +26153,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26073,14 +26163,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -26091,7 +26181,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26111,9 +26201,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -26148,7 +26238,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-4/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -26160,7 +26250,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -26170,7 +26260,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26180,14 +26270,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -26198,7 +26288,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26218,9 +26308,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -26255,7 +26345,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-5/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -26267,7 +26357,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -26277,7 +26367,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26287,14 +26377,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -26305,7 +26395,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26325,9 +26415,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -26362,7 +26452,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-2/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -26374,7 +26464,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -26384,7 +26474,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26394,14 +26484,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -26412,7 +26502,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26432,9 +26522,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -26469,7 +26559,7 @@
    "img": "https://images.scrydex.com/pokemon/me3-3/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -26481,7 +26571,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -26491,7 +26581,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26501,14 +26591,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -26519,7 +26609,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26539,9 +26629,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -26568,7 +26658,7 @@
    "proc": 4,
    "links": [],
    "notas": "Common",
-   "producao": "em",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -26576,8 +26666,8 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-17/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
-   "veredito": "Evitar",
+   "score": 50,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -26588,7 +26678,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 12,
       "estado": "ok",
       "max": 30
      },
@@ -26598,7 +26688,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26608,25 +26698,25 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 35,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 12,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 0,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26646,20 +26736,20 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 9,
      "baseMax": 23,
-     "total": 3
+     "total": 12
     }
    },
    "precoAtual": null,
    "moeda": null,
    "confianca": 70,
    "campos_auto": [
-    "set_nome",
     "ano",
-    "tipo_set",
     "img",
-    "producao"
+    "producao",
+    "set_nome",
+    "tipo_set"
    ],
    "cobertura": "sem_dados",
    "obs": []
@@ -26675,7 +26765,7 @@
    "proc": 4,
    "links": [],
    "notas": "Uncommon",
-   "producao": "em",
+   "producao": "fim_anunciado",
    "ultima_reimpressao": null,
    "tipo_set": "principal",
    "pop_psa10": null,
@@ -26683,8 +26773,8 @@
    "img": "https://images.scrydex.com/pokemon/me2pt5-15/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
-   "veredito": "Evitar",
+   "score": 50,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -26695,7 +26785,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 12,
       "estado": "ok",
       "max": 30
      },
@@ -26705,7 +26795,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26715,25 +26805,25 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 35,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 12,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
      "sub": {
       "producao": {
-       "v": 0,
+       "v": 5,
        "estado": "ok",
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26753,20 +26843,20 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 9,
      "baseMax": 23,
-     "total": 3
+     "total": 12
     }
    },
    "precoAtual": null,
    "moeda": null,
    "confianca": 70,
    "campos_auto": [
-    "set_nome",
     "ano",
-    "tipo_set",
     "img",
-    "producao"
+    "producao",
+    "set_nome",
+    "tipo_set"
    ],
    "cobertura": "sem_dados",
    "obs": []
@@ -26790,7 +26880,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-logo/logo",
    "origem": "descoberta",
    "racio": null,
-   "score": 41,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -26802,7 +26892,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -26812,7 +26902,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26822,14 +26912,14 @@
       "max": 10
      }
     },
-    "base": 29,
+    "base": 33,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -26840,7 +26930,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26860,9 +26950,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -26897,7 +26987,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-logo/logo",
    "origem": "descoberta",
    "racio": null,
-   "score": 36,
+   "score": 41,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -26909,7 +26999,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -26919,7 +27009,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -26929,14 +27019,14 @@
       "max": 10
      }
     },
-    "base": 25,
+    "base": 29,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 12,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -26947,7 +27037,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -26967,9 +27057,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27004,7 +27094,7 @@
    "img": "https://images.scrydex.com/pokemon/me55-logo/logo",
    "origem": "descoberta",
    "racio": null,
-   "score": 41,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27016,7 +27106,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27026,7 +27116,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27036,14 +27126,14 @@
       "max": 10
      }
     },
-    "base": 29,
+    "base": 33,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -27054,7 +27144,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27074,9 +27164,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27111,7 +27201,7 @@
    "img": "https://images.scrydex.com/pokemon/me55-logo/logo",
    "origem": "descoberta",
    "racio": null,
-   "score": 36,
+   "score": 41,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27123,7 +27213,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27133,7 +27223,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27143,14 +27233,14 @@
       "max": 10
      }
     },
-    "base": 25,
+    "base": 29,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 12,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -27161,7 +27251,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27181,9 +27271,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27218,7 +27308,7 @@
    "img": "https://images.scrydex.com/pokemon/me55-4/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27230,7 +27320,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27240,7 +27330,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27250,14 +27340,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -27268,7 +27358,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27288,9 +27378,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27325,7 +27415,7 @@
    "img": "https://images.scrydex.com/pokemon/me55-5/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27337,7 +27427,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27347,7 +27437,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27357,14 +27447,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -27375,7 +27465,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27395,9 +27485,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27432,7 +27522,7 @@
    "img": "https://images.scrydex.com/pokemon/me55-2/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27444,7 +27534,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27454,7 +27544,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27464,14 +27554,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -27482,7 +27572,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27502,9 +27592,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27539,7 +27629,7 @@
    "img": "https://images.scrydex.com/pokemon/me55-1/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27551,7 +27641,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27561,7 +27651,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27571,14 +27661,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -27589,7 +27679,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27609,9 +27699,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27646,7 +27736,7 @@
    "img": "https://images.scrydex.com/pokemon/me55-3/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27658,7 +27748,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27668,7 +27758,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27678,14 +27768,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -27696,7 +27786,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27716,9 +27806,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27753,7 +27843,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-69/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27765,7 +27855,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27775,7 +27865,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27785,14 +27875,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -27803,7 +27893,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27823,9 +27913,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27860,7 +27950,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-25/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27872,7 +27962,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27882,7 +27972,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27892,14 +27982,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -27910,7 +28000,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -27930,9 +28020,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -27967,7 +28057,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-4/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -27979,7 +28069,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -27989,7 +28079,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -27999,14 +28089,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -28017,7 +28107,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28037,9 +28127,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -28074,7 +28164,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-58/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -28086,7 +28176,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -28096,7 +28186,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28106,14 +28196,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -28124,7 +28214,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28144,9 +28234,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -28181,7 +28271,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-18/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -28193,7 +28283,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -28203,7 +28293,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28213,14 +28303,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -28231,7 +28321,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28251,9 +28341,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -28288,7 +28378,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-106p/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -28300,7 +28390,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -28310,7 +28400,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28320,14 +28410,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -28338,7 +28428,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28358,9 +28448,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -28395,7 +28485,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-5/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -28407,7 +28497,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -28417,7 +28507,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28427,14 +28517,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -28445,7 +28535,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28465,9 +28555,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -28502,7 +28592,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-11/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -28514,7 +28604,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -28524,7 +28614,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28534,14 +28624,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -28552,7 +28642,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28572,9 +28662,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -28609,7 +28699,7 @@
    "img": "https://images.scrydex.com/pokemon/me55c-108/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 34,
+   "score": 40,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -28621,7 +28711,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 3,
+      "v": 5,
       "estado": "ok",
       "max": 30
      },
@@ -28631,7 +28721,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28641,14 +28731,14 @@
       "max": 10
      }
     },
-    "base": 24,
+    "base": 28,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 3,
+     "escassez": 5,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -28659,7 +28749,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28679,9 +28769,9 @@
        "max": 2
       }
      },
-     "base": 2,
+     "base": 4,
      "baseMax": 23,
-     "total": 3
+     "total": 5
     }
    },
    "precoAtual": null,
@@ -28716,8 +28806,8 @@
    "img": "https://images.scrydex.com/pokemon/me6-logo/logo",
    "origem": "descoberta",
    "racio": null,
-   "score": 47,
-   "veredito": "Evitar",
+   "score": 53,
+   "veredito": "Acompanhar",
    "detalhe": {
     "tendencia": null,
     "tendencia_estado": "sem_dados",
@@ -28728,7 +28818,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -28738,7 +28828,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28748,14 +28838,14 @@
       "max": 10
      }
     },
-    "base": 33,
+    "base": 37,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -28766,7 +28856,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28786,9 +28876,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -28823,7 +28913,7 @@
    "img": "https://images.scrydex.com/pokemon/me6-logo/logo",
    "origem": "descoberta",
    "racio": null,
-   "score": 41,
+   "score": 47,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -28835,7 +28925,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -28845,7 +28935,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28855,14 +28945,14 @@
       "max": 10
      }
     },
-    "base": 29,
+    "base": 33,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 12,
-     "idade": 0,
+     "idade": 2,
      "tipo": 10
     },
     "escassez": {
@@ -28873,7 +28963,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -28893,9 +28983,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -28930,7 +29020,7 @@
    "img": "https://images.scrydex.com/pokemon/me6-7/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -28942,7 +29032,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -28952,7 +29042,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -28962,14 +29052,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -28980,7 +29070,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -29000,9 +29090,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -29037,7 +29127,7 @@
    "img": "https://images.scrydex.com/pokemon/me6-5/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -29049,7 +29139,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -29059,7 +29149,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -29069,14 +29159,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -29087,7 +29177,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -29107,9 +29197,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -29144,7 +29234,7 @@
    "img": "https://images.scrydex.com/pokemon/me6-3/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -29156,7 +29246,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -29166,7 +29256,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -29176,14 +29266,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -29194,7 +29284,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -29214,9 +29304,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -29251,7 +29341,7 @@
    "img": "https://images.scrydex.com/pokemon/me6-1/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -29263,7 +29353,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -29273,7 +29363,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -29283,14 +29373,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -29301,7 +29391,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -29321,9 +29411,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -29358,7 +29448,7 @@
    "img": "https://images.scrydex.com/pokemon/me6-2/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -29370,7 +29460,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -29380,7 +29470,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -29390,14 +29480,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -29408,7 +29498,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -29428,9 +29518,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -29465,7 +29555,7 @@
    "img": "https://images.scrydex.com/pokemon/me6-4/large",
    "origem": "descoberta",
    "racio": null,
-   "score": 40,
+   "score": 46,
    "veredito": "Evitar",
    "detalhe": {
     "tendencia": null,
@@ -29477,7 +29567,7 @@
       "max": 30
      },
      "escassez": {
-      "v": 7,
+      "v": 9,
       "estado": "ok",
       "max": 30
      },
@@ -29487,7 +29577,7 @@
       "max": 20
      },
      "idade": {
-      "v": 0,
+      "v": 2,
       "estado": "ok",
       "max": 10
      },
@@ -29497,14 +29587,14 @@
       "max": 10
      }
     },
-    "base": 28,
+    "base": 32,
     "baseMax": 70,
     "confianca": 70,
     "pontos": {
      "tendencia": 0,
-     "escassez": 7,
+     "escassez": 9,
      "procura": 16,
-     "idade": 0,
+     "idade": 2,
      "tipo": 5
     },
     "escassez": {
@@ -29515,7 +29605,7 @@
        "max": 10
       },
       "reimpressao": {
-       "v": 2,
+       "v": 4,
        "estado": "ok",
        "max": 8
       },
@@ -29535,9 +29625,9 @@
        "max": 2
       }
      },
-     "base": 5,
+     "base": 7,
      "baseMax": 23,
-     "total": 7
+     "total": 9
     }
    },
    "precoAtual": null,
@@ -29567,8 +29657,8 @@
    {
     "horizonte": 90,
     "universo": {
-     "n": 116,
-     "media": 140.3,
+     "n": 130,
+     "media": 133.1,
      "mediana": 0.0
     },
     "vereditos": {
@@ -29577,21 +29667,21 @@
       "media": 323.1,
       "mediana": -29.6,
       "acerto": 17,
-      "vantagem": 182.8
+      "vantagem": 190.0
      },
      "Evitar": {
-      "n": 32,
-      "media": 218.9,
+      "n": 34,
+      "media": 233.9,
       "mediana": 0.3,
       "acerto": 50,
-      "vantagem": 78.6
+      "vantagem": 100.8
      },
      "Acompanhar": {
-      "n": 78,
-      "media": 93.9,
+      "n": 90,
+      "media": 82.4,
       "mediana": 0.0,
       "acerto": null,
-      "vantagem": -46.4
+      "vantagem": -50.7
      }
     }
    },
@@ -29624,10 +29714,24 @@
     "score": 58,
     "precoRef": 1.76,
     "precoFim": 1.9,
-    "dataFim": "2026-12-31",
+    "dataFim": "2027-01-01",
     "moeda": "USD",
     "retorno": 7.7,
     "acertou": null
+   },
+   {
+    "item_id": "d-me3-15",
+    "nome": "Salandit 15/88",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Evitar",
+    "score": 28,
+    "precoRef": 0.99,
+    "precoFim": 0.99,
+    "dataFim": "2027-01-01",
+    "moeda": "USD",
+    "retorno": 0.0,
+    "acertou": true
    },
    {
     "item_id": "d-me3-16",
@@ -29652,7 +29756,7 @@
     "score": 40,
     "precoRef": 1.69,
     "precoFim": 1.69,
-    "dataFim": "2026-12-31",
+    "dataFim": "2027-01-01",
     "moeda": "USD",
     "retorno": 0.0,
     "acertou": true
@@ -29669,6 +29773,20 @@
     "dataFim": "2026-12-31",
     "moeda": "USD",
     "retorno": 661.5,
+    "acertou": false
+   },
+   {
+    "item_id": "d-me2-3",
+    "nome": "Vileplume 3/94",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Evitar",
+    "score": 37,
+    "precoRef": 0.19,
+    "precoFim": 1.99,
+    "dataFim": "2027-01-01",
+    "moeda": "USD",
+    "retorno": 947.4,
     "acertou": false
    },
    {
@@ -29756,6 +29874,20 @@
     "acertou": true
    },
    {
+    "item_id": "d-sv8-238",
+    "nome": "Pikachu ex 238/191",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 57,
+    "precoRef": 126.0,
+    "precoFim": 126.0,
+    "dataFim": "2027-01-01",
+    "moeda": "USD",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
     "item_id": "d-sv8-239",
     "nome": "Latias ex 239/191",
     "data": "2026-11-01",
@@ -29766,6 +29898,160 @@
     "precoFim": 125.0,
     "dataFim": "2026-12-31",
     "moeda": "USD",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-sv8-237",
+    "nome": "Milotic ex 237/191",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 57,
+    "precoRef": 73.4,
+    "precoFim": 73.4,
+    "dataFim": "2027-01-01",
+    "moeda": "USD",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-zsv10pt5-172",
+    "nome": "Zekrom ex 172/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 551.9,
+    "precoFim": 551.9,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-zsv10pt5-171",
+    "nome": "Victini 171/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 377.36,
+    "precoFim": 377.36,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-zsv10pt5-166",
+    "nome": "Zekrom ex 166/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 180.61,
+    "precoFim": 180.61,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-zsv10pt5-105",
+    "nome": "Seismitoad 105/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 95.6,
+    "precoFim": 95.6,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-zsv10pt5-165",
+    "nome": "Kyurem ex 165/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 57.78,
+    "precoFim": 57.78,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-rsv10pt5-173",
+    "nome": "Reshiram ex 173/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 269.65,
+    "precoFim": 269.65,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-rsv10pt5-166",
+    "nome": "Reshiram ex 166/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 146.18,
+    "precoFim": 146.18,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-rsv10pt5-169",
+    "nome": "Hydreigon ex 169/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 61.63,
+    "precoFim": 61.63,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-rsv10pt5-167",
+    "nome": "Keldeo ex 167/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 41.9,
+    "precoFim": 41.9,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
+    "retorno": 0.0,
+    "acertou": null
+   },
+   {
+    "item_id": "d-rsv10pt5-143",
+    "nome": "Zoroark 143/86",
+    "data": "2026-11-01",
+    "horizonte": 90,
+    "veredito": "Acompanhar",
+    "score": 56,
+    "precoRef": 40.61,
+    "precoFim": 40.61,
+    "dataFim": "2027-01-01",
+    "moeda": "EUR",
     "retorno": 0.0,
     "acertou": null
    },
@@ -30043,10 +30329,10 @@
     "veredito": "Acompanhar",
     "score": 65,
     "precoRef": 1.96,
-    "precoFim": 0.19,
-    "dataFim": "2026-12-27",
+    "precoFim": 1.99,
+    "dataFim": "2027-01-01",
     "moeda": "USD",
-    "retorno": -90.3,
+    "retorno": 1.5,
     "acertou": null
    },
    {
@@ -31241,9 +31527,9 @@
    }
   ],
   "pendentes": {
-   "n": 58,
-   "diasParaPrimeira": 31
+   "n": 116,
+   "diasParaPrimeira": 30
   },
-  "totalPrevisoes": 5935
+  "totalPrevisoes": 5993
  }
 }
